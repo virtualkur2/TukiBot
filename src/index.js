@@ -29,9 +29,7 @@ for(let file of commandFiles) {
   client.commands.set(command.name, command);
 }
 
-
 client.on('ready', () => {
-  console.log(typeof client.user.setPresence);
   client.user.setPresence({
     status: 'online',
     activity: {
