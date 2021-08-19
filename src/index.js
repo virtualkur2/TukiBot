@@ -30,12 +30,8 @@ for(let file of commandFiles) {
 }
 
 client.on('ready', () => {
-  client.user.setPresence({
-    status: 'online',
-    activity: {
-      name: '!Tuki',
-      type: 'PLAYING'
-    }
+  client.user.setActivity('lo bruja que eres!!!', {
+    type: 'WATCHING'
   });
 });
 
