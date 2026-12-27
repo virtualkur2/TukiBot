@@ -1,11 +1,19 @@
 const { REST, Routes } = require('discord.js');
 const fs = require('node:fs');
 const path = require('node:path');
+const { requireEnv } = require('./config');
 require('dotenv').config();
 
-const botToken = process.env.DISCORD_BOT_TOKEN;
-const clientId = process.env.DISCORD_CLIENT_ID;
-const guilds = process.env.GUILDS.split(',');
+let env;
+try {
+  env = requireEnv(['DISCORD_BOT_TOKEN', 'DISCORD_CLIENT_ID', 'GUILDS']);
+}
+catch (error) {
+  console.error(error.message);
+  process.exit(1);
+}
+
+const guilds = env.GUILDS.split(',').map(id => id.trim()).filter(Boolean);
 const commands = [];
 // Grab all the command files from the commands directory you created earlier
 const commandsPath = path.join(__dirname, 'commands');
@@ -20,7 +28,7 @@ for (const file of commandFiles) {
 }
 
 // Construct and prepare an instance of the REST module
-const rest = new REST({ version: '10' }).setToken(botToken);
+const rest = new REST({ version: '10' }).setToken(env.DISCORD_BOT_TOKEN);
 
 // and deploy your commands!
 (async () => {
@@ -31,7 +39,7 @@ const rest = new REST({ version: '10' }).setToken(botToken);
       // The put method is used to fully refresh all commands in the guild with the current set
 
       const data = await rest.put(
-        Routes.applicationGuildCommands(clientId, guildId),
+        Routes.applicationGuildCommands(env.DISCORD_CLIENT_ID, guildId),
         { body: commands },
       );
 
