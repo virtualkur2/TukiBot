@@ -19,6 +19,9 @@ const slap = {
     await interaction.deferReply();
     const slaps = await giphyClient.search('gifs', slapGifs);
     const totalSlaps = slaps.data.length;
+    if (!totalSlaps) {
+      return interaction.editReply('Mielda menol, no conseguí ni una cachetada.');
+    }
     const randomIndex = Math.floor(Math.random() * totalSlaps);
     const randomGif = new AttachmentBuilder(slaps.data[randomIndex].images.fixed_height.url);
     const source = interaction.options.getUser('source');
