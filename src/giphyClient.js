@@ -1,10 +1,15 @@
-const Giphy = require('giphy-js-sdk-core');
-const client = Giphy(process.env.GIPHY_API_KEY);
+const API_URL = 'https://api.giphy.com/v1';
 
 const giphyClient = {
-  search: (type, queryOptions) => {return client.search(type, queryOptions);},
-  getCategories: () => {return client.categoriesForGifs({});},
-  getTermSuggestions: term => {return client.termSuggestions(term);}
-}
+	async search(type, options) {
+		const url = new URL(`${API_URL}/${type}/search`);
+		url.search = new URLSearchParams({ ...options, api_key: process.env.GIPHY_API_KEY });
+		const response = await fetch(url);
+		if (!response.ok) {
+			throw new Error(`Giphy search failed: ${response.status} ${response.statusText}`);
+		}
+		return response.json();
+	},
+};
 
 module.exports = giphyClient;
