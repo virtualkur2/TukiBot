@@ -33,6 +33,15 @@ test('/cachetada defers before asking Giphy', async (t) => {
   assert.deepStrictEqual(calls, ['deferReply', 'search', 'editReply']);
 });
 
+test('/cachetada answers when Giphy has no results', async (t) => {
+  const calls = [];
+  t.mock.method(giphyClient, 'search', async () => ({ data: [] }));
+
+  await slap.execute(fakeInteraction(calls));
+
+  assert.deepStrictEqual(calls, ['deferReply', 'editReply']);
+});
+
 test('/robar defers before uploading the GIF', async () => {
   const calls = [];
 
