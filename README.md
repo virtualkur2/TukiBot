@@ -14,7 +14,7 @@ A Discord bot with Venezuelan slang, built with [discord.js](https://discord.js.
 
 ## Requirements
 
-- Node.js 18 or later
+- Node.js 18.17 or later
 - A Discord application with a bot user ([Developer Portal](https://discord.com/developers/applications))
 - A Giphy API key ([Developer Dashboard](https://developers.giphy.com/dashboard/))
 
@@ -55,12 +55,12 @@ npm run start:dev  # restart on file changes
 
 ```bash
 npm test               # automated tests, no connection to Discord or Giphy
-npx eslint src test    # lint
+npm run lint           # lint
 node test/giphyTest.js # manual check of your Giphy key
 ```
 
 Code is indented with 2 spaces (see `.editorconfig`). Work on a branch and open a
-pull request into `master`.
+pull request into `master`. GitHub Actions runs lint and tests on it.
 
 ```
 src/
