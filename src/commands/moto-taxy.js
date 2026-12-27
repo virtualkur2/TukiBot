@@ -29,7 +29,7 @@ const locations = [
   'La Vega',
   'El Zoológico',
   'Las Adjuntas',
-  'El Guarataro'
+  'El Guarataro',
 ];
 
 const streets = [
@@ -84,10 +84,10 @@ const mototaxi = {
     const situation = randomSituations.shift();
     const street = randomStreets.shift();
     const message = `${interaction.user
-      } pidió un servicio de Moto Taxi para ir a ${location
-      } y ${situation
-      } en la ${street
-      }, qué bolas!!!`;
+    } pidió un servicio de Moto Taxi para ir a ${location
+    } y ${situation
+    } en la ${street
+    }, qué bolas!!!`;
     await interaction.reply(message);
   },
 };

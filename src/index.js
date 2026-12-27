@@ -14,28 +14,28 @@ const client = new Client({ intents: [GatewayIntentBits.Guilds] });
 
 // Register events
 for (const file of eventFiles) {
-	const filePath = path.join(eventsPath, file);
-	const event = require(filePath);
-	const handler = (...args) => event.execute(...args);
-	if (event.once) {
-		client.once(event.name, handler);
-	}
-	else {
-		client.on(event.name, handler);
-	}
+  const filePath = path.join(eventsPath, file);
+  const event = require(filePath);
+  const handler = (...args) => event.execute(...args);
+  if (event.once) {
+    client.once(event.name, handler);
+  }
+  else {
+    client.on(event.name, handler);
+  }
 }
 
 
 // Register commands
 client.commands = new Collection();
 for (const file of commandFiles) {
-	const filePath = path.join(commandsPath, file);
-	const command = require(filePath);
-	if ('data' in command && 'execute' in command) {
-		client.commands.set(command.data.name, command);
-		continue;
-	}
-	console.log(`[WARNING] El comando en ${filePath} no contiene los campos "data" o "execute"`);
+  const filePath = path.join(commandsPath, file);
+  const command = require(filePath);
+  if ('data' in command && 'execute' in command) {
+    client.commands.set(command.data.name, command);
+    continue;
+  }
+  console.log(`[WARNING] El comando en ${filePath} no contiene los campos "data" o "execute"`);
 }
 
 client.login(botToken);
