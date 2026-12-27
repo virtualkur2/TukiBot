@@ -59,8 +59,18 @@ npm run lint           # lint
 node test/giphyTest.js # manual check of your Giphy key
 ```
 
-Code is indented with 2 spaces (see `.editorconfig`). Work on a branch and open a
-pull request into `master`. GitHub Actions runs lint and tests on it.
+Code is indented with 2 spaces (see `.editorconfig`).
+
+## Branches
+
+| Branch | Purpose |
+|---|---|
+| `master` | What is deployed |
+| `develop` | New work, until the next release |
+
+For a change, branch from `develop` and open a pull request back into `develop`.
+To release, open a pull request from `develop` into `master`. GitHub Actions runs
+lint and tests on every pull request.
 
 ```
 src/
