@@ -1,5 +1,6 @@
 const { SlashCommandBuilder, AttachmentBuilder } = require('discord.js');
 const giphyClient = require('../giphyClient');
+const log = require('../logger');
 const slapGifs = { q: 'slap', limit: 100 };
 
 const slap = {
@@ -20,6 +21,7 @@ const slap = {
     const slaps = await giphyClient.search('gifs', slapGifs);
     const totalSlaps = slaps.data.length;
     if (!totalSlaps) {
+      log.warn('Giphy returned no results', { command: 'cachetada' });
       return interaction.editReply('Mielda menol, no conseguí ni una cachetada.');
     }
     const randomIndex = Math.floor(Math.random() * totalSlaps);

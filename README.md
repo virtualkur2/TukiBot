@@ -78,6 +78,7 @@ src/
   deploy-commands.js  registers the slash commands
   giphyClient.js      Giphy search
   loadCommands.js     reads commands/, for both of the above
+  logger.js           one JSON log line per event, without tokens or user data
   commands/           one file per command
   events/             one file per Discord event
   utils/              shared helpers
