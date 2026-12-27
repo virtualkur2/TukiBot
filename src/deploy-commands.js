@@ -13,10 +13,10 @@ console.log(`Reading commands from: ${commandsPath}`);
 const commandFiles = fs.readdirSync(commandsPath).filter(file => file.endsWith('.js'));
 // Grab the SlashCommandBuilder#toJSON() output of each command's data for deployment
 for (const file of commandFiles) {
-	const filePath = path.join(commandsPath, file);
-	console.log(`filePath: ${filePath}`);
-	const command = require(filePath);
-	commands.push(command.data.toJSON());
+  const filePath = path.join(commandsPath, file);
+  console.log(`filePath: ${filePath}`);
+  const command = require(filePath);
+  commands.push(command.data.toJSON());
 }
 
 // Construct and prepare an instance of the REST module
@@ -24,22 +24,22 @@ const rest = new REST({ version: '10' }).setToken(botToken);
 
 // and deploy your commands!
 (async () => {
-	for (const guildId of guilds) {
-		try {
-			console.log(`Started refreshing ${commands.length} application (/) commands on GUILD: ${guildId}.`);
+  for (const guildId of guilds) {
+    try {
+      console.log(`Started refreshing ${commands.length} application (/) commands on GUILD: ${guildId}.`);
 
-			// The put method is used to fully refresh all commands in the guild with the current set
+      // The put method is used to fully refresh all commands in the guild with the current set
 
-			const data = await rest.put(
-				Routes.applicationGuildCommands(clientId, guildId),
-				{ body: commands },
-			);
+      const data = await rest.put(
+        Routes.applicationGuildCommands(clientId, guildId),
+        { body: commands },
+      );
 
-			console.log(`Successfully reloaded ${data.length} application (/) commands.`);
-		}
-		catch (error) {
-			// And of course, make sure you catch and log any errors!
-			console.error(error);
-		}
-	}
+      console.log(`Successfully reloaded ${data.length} application (/) commands.`);
+    }
+    catch (error) {
+      // And of course, make sure you catch and log any errors!
+      console.error(error);
+    }
+  }
 })();
