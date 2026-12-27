@@ -2,6 +2,7 @@ const { Client, GatewayIntentBits, Collection } = require('discord.js');
 const fs = require('node:fs');
 const path = require('node:path');
 const { requireEnv } = require('./config');
+const { loadCommands } = require('./loadCommands');
 const { registerSafetyHandlers } = require('./safety');
 require('dotenv').config();
 
@@ -14,8 +15,6 @@ catch (error) {
   process.exit(1);
 }
 
-const commandsPath = path.join(__dirname, 'commands');
-const commandFiles = fs.readdirSync(commandsPath).filter(file => file.endsWith('.js'));
 
 const eventsPath = path.join(__dirname, 'events');
 const eventFiles = fs.readdirSync(eventsPath).filter(file => file.endsWith('.js'));
@@ -40,14 +39,8 @@ for (const file of eventFiles) {
 
 // Register commands
 client.commands = new Collection();
-for (const file of commandFiles) {
-  const filePath = path.join(commandsPath, file);
-  const command = require(filePath);
-  if ('data' in command && 'execute' in command) {
-    client.commands.set(command.data.name, command);
-    continue;
-  }
-  console.log(`[WARNING] El comando en ${filePath} no contiene los campos "data" o "execute"`);
+for (const command of loadCommands()) {
+  client.commands.set(command.data.name, command);
 }
 
 client.login(env.DISCORD_BOT_TOKEN);

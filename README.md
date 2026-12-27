@@ -67,6 +67,7 @@ src/
   index.js            starts the bot and loads commands and events
   deploy-commands.js  registers the slash commands
   giphyClient.js      Giphy search
+  loadCommands.js     reads commands/, for both of the above
   commands/           one file per command
   events/             one file per Discord event
   utils/              shared helpers
