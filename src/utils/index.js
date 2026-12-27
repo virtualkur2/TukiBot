@@ -1,24 +1,4 @@
 const utils = {
-  getUserFromMention: (client, mention) => {
-    if (!mention) return;
-
-    if (mention.startsWith('<@') && mention.endsWith('>')) {
-      mention = mention.slice(2, -1);
-
-      if (mention.startsWith('!')) {
-        mention = mention.slice(1);
-      }
-      console.log(client.users.get(mention));
-      return client.users;
-    }
-    return;
-  },
-  getMentionedUsers: (message) => {
-    if (!message.mentions) {
-      return;
-    }
-    return message.mentions.users.array();
-  },
   shuffle: (arr) => {
     if (!Array.isArray(arr)) return arr;
     const array = arr.map(e => e);

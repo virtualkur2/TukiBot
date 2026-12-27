@@ -1,1 +1,86 @@
 # TukiBot
+
+A Discord bot with Venezuelan slang, built with [discord.js](https://discord.js.org/) 14.
+
+## Commands
+
+| Command | What it does |
+|---|---|
+| `/tuki` | Greets you |
+| `/ping` | Replies to check the bot is alive |
+| `/cachetada [source] [target]` | A slap, with a random GIF from Giphy |
+| `/robar [source] [target]` | A robbery attempt, with a random local GIF |
+| `/mototaxi` | A random moto taxi ride through Caracas |
+
+## Requirements
+
+- Node.js 18 or later
+- A Discord application with a bot user ([Developer Portal](https://discord.com/developers/applications))
+- A Giphy API key ([Developer Dashboard](https://developers.giphy.com/dashboard/))
+
+Invite the bot to your server with the `bot` and `applications.commands` scopes.
+
+## Setup
+
+Install the dependencies:
+
+```bash
+npm install
+```
+
+Create a `.env` file in the project root. It is ignored by git; never commit it.
+
+```ini
+DISCORD_BOT_TOKEN=your bot token
+DISCORD_CLIENT_ID=your application ID
+GUILDS=server ID, or several separated by commas without spaces
+GIPHY_API_KEY=your Giphy API key
+```
+
+Register the slash commands in your servers. Run this again whenever you add a
+command or change its name, description or options:
+
+```bash
+npm run deploy
+```
+
+Start the bot from the project root, where `.env` is:
+
+```bash
+npm start          # run it
+npm run start:dev  # restart on file changes
+```
+
+## Development
+
+```bash
+npm test               # automated tests, no connection to Discord or Giphy
+npx eslint src test    # lint
+node test/giphyTest.js # manual check of your Giphy key
+```
+
+Code is indented with 2 spaces (see `.editorconfig`). Work on a branch and open a
+pull request into `master`.
+
+```
+src/
+  index.js            starts the bot and loads commands and events
+  deploy-commands.js  registers the slash commands
+  giphyClient.js      Giphy search
+  commands/           one file per command
+  events/             one file per Discord event
+  utils/              shared helpers
+  assets/             images and GIFs
+test/
+```
+
+To add a command, create a file in `src/commands/` that exports `data` (a
+`SlashCommandBuilder`) and `execute(interaction)`, then run `npm run deploy`.
+If it can take more than 3 seconds, call `interaction.deferReply()` first and
+answer with `interaction.editReply()`.
+
+## License
+
+MIT
+
+Created with the help of Claude Code.
