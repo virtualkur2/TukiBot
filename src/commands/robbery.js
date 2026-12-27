@@ -1,71 +1,45 @@
+const { SlashCommandBuilder, AttachmentBuilder } = require('discord.js');
 const path = require('path');
-const https = require('https');
-// const giphyClient = require('../giphyClient');
+const fs = require('fs');
 const shuffle = require('../utils').shuffle;
-const robberyGifs = {q: 'robbery fail', limit: 20, offset: 0, rating: 'PG'} // <- Muy pocos gifs
+const messageNoGif = 'Mielda menol, me caí con los kilos';
+let robberyRandom = [];
 
-let gifData = [];
+const robbery = {
+	data: new SlashCommandBuilder()
+		.setName('robar')
+		.setDescription('Te tiro un quieto, menol')
+		.addUserOption(option =>
+			option.setName('source')
+				.setDescription('Yunta 1'),
+		)
+		.addUserOption(option =>
+			option.setName('target')
+				.setDescription('Yunta 2'),
+		),
+	async execute(interaction) {
+		const source = interaction.options.getUser('source');
+		const target = interaction.options.getUser('target');
+		const robberyPath = path.join(__dirname, '../assets/robbery');
+		const robberyGifs = fs.readdirSync(robberyPath).filter(file => file.endsWith('.gif'));
+		if (!(robberyGifs && robberyGifs.length)) {
+			return interaction.reply(messageNoGif);
+		}
+		if (!robberyRandom.length) {
+			robberyRandom = shuffle(robberyGifs);
+		}
+		const robberyImage = robberyRandom.pop();
+		const robberyImageURL = path.join(robberyPath, robberyImage);
+		const randomRobberyGif = new AttachmentBuilder(robberyImageURL);
+		let message = 'Verga el mío, me caí con los kilos!!!';
+		if (target && source) {
+			message = `${source} trató de robar a ${target} y no pudo, que bolas!!!`;
+		}
+		if ((target && !source) || (source && !target)) {
+			message = `Quieto ${source ?? target} tas robao!!! Mielda menol, salió mal, pira pira!!!`;
+		}
+		await interaction.reply({ files: [randomRobberyGif], content: message });
+	},
+};
 
-const robberyCommand = {
-  name: 'robbery',
-  description: 'Te tiro un quieto, menol',
-  gif:{
-    attachment: path.join(__dirname, 'robbery.gif'),
-    name: 'robbery.gif'
-  },
-  async execute(message, users) {
-    try {
-      if(!gifData.length) {
-        response = await new Promise((resolve, reject) => {
-          https.get('https://omnipc.ddns.net/api/tuki/robbery', res => {
-            const { statusCode } = res;
-            const contentType = res.headers['content-type'];
-            let error;
-            // Any 2xx status code signals a successful response but
-            // here we're only checking for 200.
-            if (statusCode !== 200) {
-              error = new Error('Request Failed.\n' +
-                                `Status Code: ${statusCode}`);
-            } else if (!/^application\/json/.test(contentType)) {
-              error = new Error('Invalid content-type.\n' +
-                                `Expected application/json but received ${contentType}`);
-            }
-            if(error) {
-              console.error(error.message);
-              res.resume();
-              return reject(error);
-            }
-            res.setEncoding('utf8');
-            let rawData = '';
-            res.on('data', chunk => { rawData += chunk; });
-            res.on('end', () => {
-              try {
-                const response = JSON.parse(rawData);
-                console.info(`Robbery Gif's list refreshed at: ${new Date()}`);
-                let files = response.data.map(fileName => `https://omnipc.ddns.net/api/tuki/${fileName}`);
-                gifData = shuffle(files);
-                resolve();
-              } catch (e) {
-                console.error(e.message);
-                return reject(error);
-              }
-            });
-          });
-        });
-      }
-      const gif = gifData.shift();
-      console.info(`Command: ${this.name}.`);
-      console.info(`Extracting url from list: ${gif}`);
-      console.info(`List now contains ${gifData.length} elements`);
-      let msg = users[0] ? (users[1] ? `${users[0]} trató de robar a ${users[1]} y no pudo, que bolas!!!` : `Quieto ${users[0]} tas robao!!! Mielda menol, salió mal, pira pira.`) : 'Verga el mío, me caí con los kilos.';
-      message.channel.send(msg, {
-        files: [gif]
-      });
-    } catch(error) {
-      console.log(error.message);
-      message.channel.send(`Mensaje pal pran: ${error.message}\nArregla esta vaina, convive.`);
-    }
-  }
-}
-
-module.exports = robberyCommand;
+module.exports = robbery;

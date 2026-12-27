@@ -1,27 +1,38 @@
+const { SlashCommandBuilder, AttachmentBuilder } = require('discord.js');
 const giphyClient = require('../giphyClient');
-const slapGifs = {q: 'slap', limit: 100};
-let count = 0;
-const slapCommand = {
-  name: 'slap',
-  description: 'Te mete senda cachetada',
-  execute(message, users) {
-    count++;
-    console.log(count);
-    giphyClient.search('gifs', slapGifs)
-      .then(response => {
-        const totalResponses = response.data.length;
-        const randomIndex = Math.floor(Math.random()*totalResponses);
-        const randomGif = response.data[randomIndex];
-        console.log(users[0]);
-        let msg = users[0] ? (users[1] ? `Mielda ${users[1]}, tremenda cachetada te sampó ${users[0]}.` : `Agarra ahí ${users[0]}, sóbese.`) : 'Ja weno.';
-        message.channel.send(msg, {
-          files: [randomGif.images.fixed_height.url]
-        });
-      })
-      .catch(error => {
-        console.log(error.message);
-      });
-  }
-}
+const slapGifs = { q: 'slap', limit: 100 };
 
-module.exports = slapCommand;
+const slap = {
+	data: new SlashCommandBuilder()
+		.setName('cachetada')
+		.setDescription('Sisa!')
+		.addUserOption(option =>
+			option.setName('source')
+				.setDescription('Yunta 1'),
+		)
+		.addUserOption(option =>
+			option.setName('target')
+				.setDescription('Yunta 2'),
+		),
+	async execute(interaction) {
+		const slaps = await giphyClient.search('gifs', slapGifs);
+		const totalSlaps = slaps.data.length;
+		const randomIndex = Math.floor(Math.random() * totalSlaps);
+		const randomGif = new AttachmentBuilder(slaps.data[randomIndex].images.fixed_height.url);
+		const source = interaction.options.getUser('source');
+		const target = interaction.options.getUser('target');
+		let message = 'Ja weno!';
+		if (source && target) {
+			message = `Mielda ${target}, tremenda cachetada te sampó ${source}.`;
+		}
+		if (source && !target) {
+			message = `Agarra ahí ${source}, sóbese...`;
+		}
+		if (!source && target) {
+			message = `Agarra ahí ${target}, sóbese...`;
+		}
+		await interaction.reply({ files: [randomGif], content: message });
+	},
+};
+
+module.exports = slap;
