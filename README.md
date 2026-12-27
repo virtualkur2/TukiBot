@@ -14,7 +14,7 @@ A Discord bot with Venezuelan slang, built with [discord.js](https://discord.js.
 
 ## Requirements
 
-- Node.js 18.17 or later
+- Node.js 26 or later (with nvm, run `nvm use`)
 - A Discord application with a bot user ([Developer Portal](https://discord.com/developers/applications))
 - A Giphy API key ([Developer Dashboard](https://developers.giphy.com/dashboard/))
 
