@@ -2,7 +2,13 @@ const fs = require('node:fs');
 const path = require('node:path');
 const log = require('./logger');
 
-// Returns every command in the folder that has both `data` and `execute`.
+/**
+ * Loads every `.js` file in a folder that exports both `data` and `execute`.
+ * Other `.js` files are skipped with a warning.
+ *
+ * @param {string} [dir] Absolute path of the folder.
+ * @returns {import('./types').Command[]} The commands found.
+ */
 function loadCommands(dir = path.join(__dirname, 'commands')) {
   const commands = [];
   for (const file of fs.readdirSync(dir).filter(name => name.endsWith('.js'))) {

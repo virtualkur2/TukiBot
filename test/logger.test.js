@@ -3,6 +3,13 @@ const assert = require('node:assert');
 const { DiscordAPIError } = require('discord.js');
 const log = require('../src/logger');
 
+/**
+ * Collects the lines written to the console during a test.
+ *
+ * @param {import('node:test').TestContext} t Test context.
+ * @param {'log' | 'error'} stream `console` method to replace.
+ * @returns {string[]} Filled as lines are written.
+ */
 function capture(t, stream) {
   const lines = [];
   t.mock.method(console, stream, line => lines.push(line));

@@ -3,6 +3,12 @@ const assert = require('node:assert');
 const path = require('node:path');
 const { spawnSync } = require('node:child_process');
 
+/**
+ * Runs the deploy script with the upload to Discord faked.
+ *
+ * @param {string} guilds Value of the GUILDS setting.
+ * @returns {import('node:child_process').SpawnSyncReturns<string>} Exit status and output.
+ */
 function deploy(guilds) {
   return spawnSync(
     process.execPath,

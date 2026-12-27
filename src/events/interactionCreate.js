@@ -1,7 +1,13 @@
 const { Events, MessageFlags } = require('discord.js');
 const log = require('../logger');
 
-// Discord accepts a different call depending on what was already sent.
+/**
+ * Tells the user that a command failed, with the call Discord accepts for the
+ * current state of the interaction. A failure here is logged, not thrown.
+ *
+ * @param {import('discord.js').ChatInputCommandInteraction} interaction The failed command.
+ * @returns {Promise<void>}
+ */
 async function sendError(interaction) {
   const content = 'Mielda menol, no entendí el beta!';
   try {
@@ -20,8 +26,18 @@ async function sendError(interaction) {
   }
 }
 
+/**
+ * @type {import('../types').Event}
+ */
 const interactionCreate = {
   name: Events.InteractionCreate,
+  /**
+   * Runs the matching command and logs its result and duration.
+   * Interactions that are not slash commands are ignored.
+   *
+   * @param {import('discord.js').Interaction} interaction What Discord sent.
+   * @returns {Promise<void>}
+   */
   async execute(interaction) {
     if (!interaction.isChatInputCommand()) {
       return;

@@ -1,5 +1,13 @@
-// Returns the requested settings, or throws naming all the missing ones.
+/**
+ * Reads the settings the program cannot run without.
+ *
+ * @param {string[]} names Names of the required settings.
+ * @param {Record<string, string | undefined>} [env] Where to read them from.
+ * @returns {Record<string, string>} The values, trimmed, keyed by name.
+ * @throws {Error} If any setting is missing or blank. The message names all of them.
+ */
 function requireEnv(names, env = process.env) {
+  /** @type {Record<string, string>} */
   const values = {};
   const missing = [];
   for (const name of names) {

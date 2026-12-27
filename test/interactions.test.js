@@ -6,7 +6,13 @@ const slap = require('../src/commands/slap');
 const robbery = require('../src/commands/robbery');
 const interactionCreate = require('../src/events/interactionCreate');
 
-// Records the order of the calls made to Discord.
+/**
+ * Builds a stand-in interaction that records the calls made to Discord.
+ *
+ * @param {string[]} calls Receives the name of each call, in order.
+ * @param {{ deferred?: boolean, replied?: boolean }} [state] What was already sent.
+ * @returns {any} The stand-in.
+ */
 function fakeInteraction(calls, state = {}) {
   const record = name => async () => calls.push(name);
   return {
@@ -50,6 +56,14 @@ test('/robar defers before uploading the GIF', async () => {
   assert.deepStrictEqual(calls, ['deferReply', 'editReply']);
 });
 
+/**
+ * Sends the event handler a command that throws.
+ *
+ * @param {import('node:test').TestContext} t Test context, used to silence the logs.
+ * @param {{ deferred?: boolean, replied?: boolean }} state What was already sent.
+ * @param {object} [overrides] Properties that replace those of the stand-in.
+ * @returns {Promise<string[]>} The calls made to Discord.
+ */
 async function runFailingCommand(t, state, overrides = {}) {
   t.mock.method(console, 'log', () => null);
   t.mock.method(console, 'error', () => null);

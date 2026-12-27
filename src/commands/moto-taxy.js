@@ -72,10 +72,19 @@ const nextLocation = createPicker(locations);
 const nextStreet = createPicker(streets);
 const nextSituation = createPicker(situations);
 
+/**
+ * @type {import('../types').Command}
+ */
 const mototaxi = {
   data: new SlashCommandBuilder()
     .setName('mototaxi')
     .setDescription('Cooperativa Moto Taxi "Los Yuntas"'),
+  /**
+   * Tells the story of a random moto taxi ride.
+   *
+   * @param {import('discord.js').ChatInputCommandInteraction} interaction The slash command received.
+   * @returns {Promise<void>}
+   */
   async execute(interaction) {
     const location = nextLocation();
     const situation = nextSituation();

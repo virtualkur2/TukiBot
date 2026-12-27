@@ -1,6 +1,14 @@
 const { Events } = require('discord.js');
 const log = require('./logger');
 
+/**
+ * Logs connection changes and errors, and disconnects cleanly on SIGINT or SIGTERM.
+ * An uncaught exception is logged and ends the process with status 1.
+ *
+ * @param {import('discord.js').Client} client Client to watch and disconnect.
+ * @param {NodeJS.Process} [proc] Process to attach to. Replaced in tests.
+ * @returns {void}
+ */
 function registerSafetyHandlers(client, proc = process) {
   // An 'error' event without a listener would stop the process.
   client.on(Events.Error, error => log.error('Discord client error', { error }));
