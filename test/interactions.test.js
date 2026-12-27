@@ -1,0 +1,75 @@
+const test = require('node:test');
+const assert = require('node:assert');
+
+const giphyClient = require('../src/giphyClient');
+const slap = require('../src/commands/slap');
+const robbery = require('../src/commands/robbery');
+const interactionCreate = require('../src/events/interactionCreate');
+
+// Records the order of the calls made to Discord.
+function fakeInteraction(calls, state = {}) {
+  const record = name => async () => calls.push(name);
+  return {
+    deferred: false,
+    replied: false,
+    ...state,
+    options: { getUser: () => null },
+    reply: record('reply'),
+    deferReply: record('deferReply'),
+    editReply: record('editReply'),
+    followUp: record('followUp'),
+  };
+}
+
+test('/cachetada defers before asking Giphy', async (t) => {
+  const calls = [];
+  t.mock.method(giphyClient, 'search', async () => {
+    calls.push('search');
+    return { data: [{ images: { fixed_height: { url: 'https://example.com/a.gif' } } }] };
+  });
+
+  await slap.execute(fakeInteraction(calls));
+
+  assert.deepStrictEqual(calls, ['deferReply', 'search', 'editReply']);
+});
+
+test('/robar defers before uploading the GIF', async () => {
+  const calls = [];
+
+  await robbery.execute(fakeInteraction(calls));
+
+  assert.deepStrictEqual(calls, ['deferReply', 'editReply']);
+});
+
+async function runFailingCommand(t, state, overrides = {}) {
+  t.mock.method(console, 'log', () => null);
+  t.mock.method(console, 'error', () => null);
+  const calls = [];
+  const command = { execute: async () => { throw new Error('boom'); } };
+  await interactionCreate.execute({
+    ...fakeInteraction(calls, state),
+    isChatInputCommand: () => true,
+    commandName: 'x',
+    client: { commands: new Map([['x', command]]) },
+    ...overrides,
+  });
+  return calls;
+}
+
+test('error before any answer: replies', async (t) => {
+  assert.deepStrictEqual(await runFailingCommand(t, {}), ['reply']);
+});
+
+test('error after deferring: edits the pending reply', async (t) => {
+  assert.deepStrictEqual(await runFailingCommand(t, { deferred: true }), ['editReply']);
+});
+
+test('error after replying: sends a follow-up', async (t) => {
+  assert.deepStrictEqual(await runFailingCommand(t, { replied: true }), ['followUp']);
+});
+
+test('a failing error message does not throw', async (t) => {
+  await runFailingCommand(t, {}, {
+    reply: async () => { throw new Error('Unknown interaction'); },
+  });
+});

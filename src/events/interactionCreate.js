@@ -1,4 +1,23 @@
-const { Events } = require('discord.js');
+const { Events, MessageFlags } = require('discord.js');
+
+// Discord accepts a different call depending on what was already sent.
+async function sendError(interaction) {
+  const content = 'Mielda menol, no entendí el beta!';
+  try {
+    if (interaction.replied) {
+      await interaction.followUp({ content, flags: MessageFlags.Ephemeral });
+    }
+    else if (interaction.deferred) {
+      await interaction.editReply({ content });
+    }
+    else {
+      await interaction.reply({ content, flags: MessageFlags.Ephemeral });
+    }
+  }
+  catch (error) {
+    console.error(error);
+  }
+}
 
 const interactionCreate = {
   name: Events.InteractionCreate,
@@ -17,7 +36,7 @@ const interactionCreate = {
     }
     catch (error) {
       console.error(error);
-      await interaction.reply({ content: 'Mielda menol, no entendí el beta!', ephemeral: true });
+      await sendError(interaction);
     }
   },
 };

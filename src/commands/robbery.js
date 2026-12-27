@@ -25,6 +25,8 @@ const robbery = {
     if (!(robberyGifs && robberyGifs.length)) {
       return interaction.reply(messageNoGif);
     }
+    // Uploading a large GIF can take longer than the 3 seconds Discord waits.
+    await interaction.deferReply();
     if (!robberyRandom.length) {
       robberyRandom = shuffle(robberyGifs);
     }
@@ -38,7 +40,7 @@ const robbery = {
     if ((target && !source) || (source && !target)) {
       message = `Quieto ${source ?? target} tas robao!!! Mielda menol, salió mal, pira pira!!!`;
     }
-    await interaction.reply({ files: [randomRobberyGif], content: message });
+    await interaction.editReply({ files: [randomRobberyGif], content: message });
   },
 };
 
