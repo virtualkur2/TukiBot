@@ -1,9 +1,10 @@
 const { SlashCommandBuilder, AttachmentBuilder } = require('discord.js');
 const path = require('path');
 const fs = require('fs');
-const shuffle = require('../utils').shuffle;
+const { createPicker } = require('../utils');
 const messageNoGif = 'Mielda menol, me caí con los kilos';
-let robberyRandom = [];
+const robberyPath = path.join(__dirname, '../assets/robbery');
+const nextGif = createPicker(fs.readdirSync(robberyPath).filter(file => file.endsWith('.gif')));
 
 const robbery = {
   data: new SlashCommandBuilder()
@@ -20,17 +21,12 @@ const robbery = {
   async execute(interaction) {
     const source = interaction.options.getUser('source');
     const target = interaction.options.getUser('target');
-    const robberyPath = path.join(__dirname, '../assets/robbery');
-    const robberyGifs = fs.readdirSync(robberyPath).filter(file => file.endsWith('.gif'));
-    if (!(robberyGifs && robberyGifs.length)) {
+    const robberyImage = nextGif();
+    if (!robberyImage) {
       return interaction.reply(messageNoGif);
     }
     // Uploading a large GIF can take longer than the 3 seconds Discord waits.
     await interaction.deferReply();
-    if (!robberyRandom.length) {
-      robberyRandom = shuffle(robberyGifs);
-    }
-    const robberyImage = robberyRandom.pop();
     const robberyImageURL = path.join(robberyPath, robberyImage);
     const randomRobberyGif = new AttachmentBuilder(robberyImageURL);
     let message = 'Verga el mío, me caí con los kilos!!!';
