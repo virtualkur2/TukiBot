@@ -7,7 +7,11 @@ function registerSafetyHandlers(client, proc = process) {
   client.on(Events.Warn, detail => log.warn('Discord warning', { detail }));
 
   client.on(Events.ShardError, (error, shardId) => log.error('Connection error', { shardId, error }));
-  client.on(Events.ShardReconnecting, shardId => log.warn('Disconnected, reconnecting', { shardId }));
+  let shuttingDown = false;
+  client.on(Events.ShardReconnecting, shardId => {
+    // Disconnecting on purpose also emits this event.
+    if (!shuttingDown) log.warn('Disconnected, reconnecting', { shardId });
+  });
   client.on(Events.ShardResume, shardId => log.info('Reconnected', { shardId }));
   client.on(Events.ShardDisconnect, (event, shardId) =>
     log.warn('Disconnected, will not reconnect', { shardId, code: event.code }));
@@ -22,6 +26,7 @@ function registerSafetyHandlers(client, proc = process) {
   // once: a second Ctrl+C still stops the process if disconnecting hangs.
   for (const signal of ['SIGINT', 'SIGTERM']) {
     proc.once(signal, async () => {
+      shuttingDown = true;
       log.info('Shutting down', { signal });
       await client.destroy();
       proc.exit(0);
