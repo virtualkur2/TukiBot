@@ -15,6 +15,8 @@ const slap = {
         .setDescription('Yunta 2'),
     ),
   async execute(interaction) {
+    // Giphy can take longer than the 3 seconds Discord waits for an answer.
+    await interaction.deferReply();
     const slaps = await giphyClient.search('gifs', slapGifs);
     const totalSlaps = slaps.data.length;
     const randomIndex = Math.floor(Math.random() * totalSlaps);
@@ -31,7 +33,7 @@ const slap = {
     if (!source && target) {
       message = `Agarra ahí ${target}, sóbese...`;
     }
-    await interaction.reply({ files: [randomGif], content: message });
+    await interaction.editReply({ files: [randomGif], content: message });
   },
 };
 
