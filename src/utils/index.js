@@ -11,6 +11,15 @@ const utils = {
     }
     return array;
   },
+  // Returns a function that gives one item per call, in random order,
+  // without repeating until all of them have been used.
+  createPicker: (items) => {
+    let remaining = [];
+    return () => {
+      if (!remaining.length) remaining = utils.shuffle(items);
+      return remaining.pop();
+    };
+  },
 };
 
 module.exports = utils;

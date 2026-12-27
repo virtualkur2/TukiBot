@@ -1,5 +1,5 @@
 const { SlashCommandBuilder } = require('discord.js');
-const { shuffle } = require('../utils');
+const { createPicker } = require('../utils');
 
 const locations = [
   'Petare',
@@ -68,21 +68,18 @@ const situations = [
   'se le espichó el caucho a la moto',
 ];
 
-const randomStreets = [];
-const randomLocations = [];
-const randomSituations = [];
+const nextLocation = createPicker(locations);
+const nextStreet = createPicker(streets);
+const nextSituation = createPicker(situations);
 
 const mototaxi = {
   data: new SlashCommandBuilder()
     .setName('mototaxi')
     .setDescription('Cooperativa Moto Taxi "Los Yuntas"'),
   async execute(interaction) {
-    if (!randomLocations.length) randomLocations.push(...shuffle(locations));
-    if (!randomStreets.length) randomStreets.push(...shuffle(streets));
-    if (!randomSituations.length) randomSituations.push(...shuffle(situations));
-    const location = randomLocations.shift();
-    const situation = randomSituations.shift();
-    const street = randomStreets.shift();
+    const location = nextLocation();
+    const situation = nextSituation();
+    const street = nextStreet();
     const message = `${interaction.user
     } pidió un servicio de Moto Taxi para ir a ${location
     } y ${situation
