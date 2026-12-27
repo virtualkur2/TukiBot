@@ -82,3 +82,26 @@ test('a failing error message does not throw', async (t) => {
     reply: async () => { throw new Error('Unknown interaction'); },
   });
 });
+
+test('each command is logged with its server, result and duration, without the user', async (t) => {
+  const lines = [];
+  t.mock.method(console, 'log', line => lines.push(line));
+  const command = { execute: async () => null };
+
+  await interactionCreate.execute({
+    ...fakeInteraction([]),
+    isChatInputCommand: () => true,
+    commandName: 'x',
+    guildId: '42',
+    user: { id: '999' },
+    client: { commands: new Map([['x', command]]) },
+  });
+
+  assert.strictEqual(lines.length, 1);
+  const { time, durationMs, ...entry } = JSON.parse(lines[0]);
+  assert.ok(time);
+  assert.strictEqual(typeof durationMs, 'number');
+  assert.deepStrictEqual(entry, {
+    severity: 'INFO', message: 'Command completed', command: 'x', guildId: '42',
+  });
+});

@@ -1,5 +1,6 @@
 const fs = require('node:fs');
 const path = require('node:path');
+const log = require('./logger');
 
 // Returns every command in the folder that has both `data` and `execute`.
 function loadCommands(dir = path.join(__dirname, 'commands')) {
@@ -11,7 +12,7 @@ function loadCommands(dir = path.join(__dirname, 'commands')) {
       commands.push(command);
     }
     else {
-      console.log(`[WARNING] El comando en ${filePath} no contiene los campos "data" o "execute"`);
+      log.warn('Command file skipped: it needs `data` and `execute`', { file });
     }
   }
   return commands;

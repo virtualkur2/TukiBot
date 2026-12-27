@@ -36,3 +36,14 @@ for (const signal of ['SIGINT', 'SIGTERM']) {
     assert.deepStrictEqual(calls, ['destroy', 'exit 0']);
   });
 }
+
+test('closing the connection during shutdown is not reported as a problem', async (t) => {
+  const { client, proc } = setup(t);
+  client.destroy = async () => client.emit(Events.ShardReconnecting, 0);
+
+  proc.emit('SIGINT');
+  await new Promise(setImmediate);
+
+  const messages = console.log.mock.calls.map(call => JSON.parse(call.arguments[0]).message);
+  assert.deepStrictEqual(messages, ['Shutting down']);
+});

@@ -1,4 +1,5 @@
 const { Events, MessageFlags } = require('discord.js');
+const log = require('../logger');
 
 // Discord accepts a different call depending on what was already sent.
 async function sendError(interaction) {
@@ -15,7 +16,7 @@ async function sendError(interaction) {
     }
   }
   catch (error) {
-    console.error(error);
+    log.error('Could not send the error reply', { guildId: interaction.guildId, error });
   }
 }
 
@@ -27,15 +28,21 @@ const interactionCreate = {
     }
     const command = interaction.client.commands.get(interaction.commandName);
     if (!command) {
-      console.error(`[ERROR] No se encuentra un comando llamado ${interaction.commandName}`);
+      log.error('Unknown command', { command: interaction.commandName, guildId: interaction.guildId });
       return;
     }
+    const started = Date.now();
+    const context = () => ({
+      command: interaction.commandName,
+      guildId: interaction.guildId,
+      durationMs: Date.now() - started,
+    });
     try {
-      console.log(`[LOG: ${new Date().toUTCString()}] Comando recibido: ${interaction.commandName}`);
       await command.execute(interaction);
+      log.info('Command completed', context());
     }
     catch (error) {
-      console.error(error);
+      log.error('Command failed', { ...context(), error });
       await sendError(interaction);
     }
   },

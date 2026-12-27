@@ -1,6 +1,7 @@
 const { REST, Routes } = require('discord.js');
 const { requireEnv } = require('./config');
 const { loadCommands } = require('./loadCommands');
+const { serializeError } = require('./logger');
 require('dotenv').config();
 
 let env;
@@ -35,7 +36,7 @@ const rest = new REST({ version: '10' }).setToken(env.DISCORD_BOT_TOKEN);
     }
     catch (error) {
       // And of course, make sure you catch and log any errors!
-      console.error(error);
+      console.error(serializeError(error));
       process.exitCode = 1;
     }
   }
