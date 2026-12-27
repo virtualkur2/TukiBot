@@ -29,7 +29,7 @@ const locations = [
   'La Vega',
   'El Zoológico',
   'Las Adjuntas',
-  'El Guarataro'
+  'El Guarataro',
 ];
 
 const streets = [
