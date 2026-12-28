@@ -24,6 +24,15 @@
     ]
   },
   {
+    "palabra": "activo",
+    "tipo": "adjetivo",
+    "definicion": "Atento y listo para lo que venga.",
+    "ejemplo": "Avísame, que estoy activo.",
+    "variantes": [
+      "activa"
+    ]
+  },
+  {
     "palabra": "adeco",
     "tipo": "sustantivo",
     "definicion": "Seguidor del partido Acción Democrática (AD).",
@@ -47,6 +56,12 @@
     "tipo": "sustantivo masculino",
     "definicion": "Apuro, nervios o ajetreo. También se le dice así a quien vive acelerado.",
     "ejemplo": "¿Cuál es el agite? Todavía hay tiempo."
+  },
+  {
+    "palabra": "aguaje",
+    "tipo": "sustantivo masculino",
+    "definicion": "Presunción: mucho alarde y poco de verdad.",
+    "ejemplo": "Ese carro prestado es puro aguaje."
   },
   {
     "palabra": "aguarapado",
@@ -164,6 +179,15 @@
     ]
   },
   {
+    "palabra": "arrecostado",
+    "tipo": "adjetivo",
+    "definicion": "Persona que vive o come a costa de otros.",
+    "ejemplo": "El arrecostado lleva un mes en mi sofá.",
+    "variantes": [
+      "arrecostada"
+    ]
+  },
+  {
     "palabra": "arrequinta'o",
     "tipo": "adjetivo",
     "definicion": "De temperamento muy fuerte, que se enciende rápido.",
@@ -187,6 +211,12 @@
     "variantes": [
       "arrocera"
     ]
+  },
+  {
+    "palabra": "azote",
+    "tipo": "sustantivo masculino",
+    "definicion": "Delincuente temido en su zona. Se dice «azote de barrio».",
+    "ejemplo": "Agarraron al azote del sector."
   },
   {
     "palabra": "baba",
@@ -245,6 +275,15 @@
     "ejemplo": "Puso las franelas en la batea."
   },
   {
+    "palabra": "becerro",
+    "tipo": "sustantivo masculino",
+    "definicion": "Persona tonta o bruta. Es un insulto.",
+    "ejemplo": "¡Te tragaste el semáforo, becerro!",
+    "variantes": [
+      "becerra"
+    ]
+  },
+  {
     "palabra": "bemba",
     "tipo": "sustantivo femenino",
     "definicion": "Labios gruesos o boca grande.",
@@ -280,6 +319,12 @@
     "tipo": "verbo",
     "definicion": "Hacer dinero rápido y sin mucho esfuerzo.",
     "ejemplo": "Se boleó con ese negocio."
+  },
+  {
+    "palabra": "boleta",
+    "tipo": "sustantivo femenino",
+    "definicion": "Alguien que da pena ajena o llama demasiado la atención. «Estar boleta» es quedar en evidencia.",
+    "ejemplo": "No grites así, qué boleta."
   },
   {
     "palabra": "bolo",
@@ -319,6 +364,16 @@
     "tipo": "sustantivo",
     "definicion": "Amigo cercano. Viene del inglés.",
     "ejemplo": "¿Qué más, mi brother?"
+  },
+  {
+    "palabra": "bruja",
+    "tipo": "sustantivo",
+    "definicion": "Persona que mira y curiosea sin participar. «Brujear» es husmear, o ver vitrinas sin comprar.",
+    "ejemplo": "No compré nada, andaba de bruja.",
+    "variantes": [
+      "brujo",
+      "brujear"
+    ]
   },
   {
     "palabra": "buitre",
@@ -554,6 +609,15 @@
     "tipo": "sustantivo femenino",
     "definicion": "Trabajo, empleo.",
     "ejemplo": "Conseguí chamba en una panadería."
+  },
+  {
+    "palabra": "chamín",
+    "tipo": "sustantivo",
+    "definicion": "Niño o muchacho pequeño.",
+    "ejemplo": "El chamín de la vecina ya camina.",
+    "variantes": [
+      "chamina"
+    ]
   },
   {
     "palabra": "chamo",
@@ -797,6 +861,12 @@
     ]
   },
   {
+    "palabra": "cotorra",
+    "tipo": "sustantivo femenino",
+    "definicion": "Charla larga para convencer o engatusar a alguien.",
+    "ejemplo": "Me metió una cotorra y terminé comprando."
+  },
+  {
     "palabra": "cuaima",
     "tipo": "sustantivo femenino",
     "definicion": "Forma despectiva de referirse a una mujer celosa y controladora con su pareja. La cuaima es, además, una serpiente venenosa.",
@@ -861,6 +931,21 @@
     "tipo": "interjección",
     "definicion": "Para animar a alguien a hacer algo.",
     "ejemplo": "¡Date, que tú puedes!"
+  },
+  {
+    "palabra": "dateado",
+    "tipo": "adjetivo",
+    "definicion": "Que ya tiene la información.",
+    "ejemplo": "Yo estoy dateado, la fiesta es el sábado.",
+    "variantes": [
+      "dateada"
+    ]
+  },
+  {
+    "palabra": "depinga",
+    "tipo": "adjetivo",
+    "definicion": "Muy bueno, excelente. Es una expresión vulgar.",
+    "ejemplo": "El concierto estuvo depinga."
   },
   {
     "palabra": "despaloma'o",
@@ -1130,6 +1215,15 @@
     "ejemplo": "Se metió en su gajo."
   },
   {
+    "palabra": "gallo",
+    "tipo": "sustantivo masculino",
+    "definicion": "Persona ingenua, torpe o poco avispada.",
+    "ejemplo": "Ese gallo pagó el doble y ni se enteró.",
+    "variantes": [
+      "galla"
+    ]
+  },
+  {
     "palabra": "gamelote",
     "tipo": "sustantivo masculino",
     "definicion": "Palabrería sin valor. También un pasto.",
@@ -1371,6 +1465,12 @@
       "kiluo",
       "kiludo"
     ]
+  },
+  {
+    "palabra": "lacra",
+    "tipo": "sustantivo femenino",
+    "definicion": "Persona de mala conducta, dañina para los demás.",
+    "ejemplo": "Ese tipo es una lacra, ni lo saludes."
   },
   {
     "palabra": "ladilla",
@@ -2143,6 +2243,15 @@
     "ejemplo": "Se lo llevaron en el perolón."
   },
   {
+    "palabra": "picado",
+    "tipo": "adjetivo",
+    "definicion": "Ofendido o resentido por algo.",
+    "ejemplo": "Quedó picado porque no lo invitaron.",
+    "variantes": [
+      "picada"
+    ]
+  },
+  {
     "palabra": "piche",
     "tipo": "adjetivo",
     "definicion": "Que está dañado o huele mal. También algo de poco valor.",
@@ -2221,6 +2330,15 @@
     "ejemplo": "El portu me fía el pan.",
     "variantes": [
       "poltu"
+    ]
+  },
+  {
+    "palabra": "pran",
+    "tipo": "sustantivo masculino",
+    "definicion": "Preso que manda dentro de una cárcel.",
+    "ejemplo": "En ese penal nada se mueve sin permiso del pran.",
+    "variantes": [
+      "pranes"
     ]
   },
   {
@@ -2416,6 +2534,15 @@
     "ejemplo": "Le sampó una cachetada."
   },
   {
+    "palabra": "sano",
+    "tipo": "adjetivo",
+    "definicion": "Tranquilo, sin problema. «Todo sano» significa que todo está bien.",
+    "ejemplo": "Tranquilo, mi pana, todo sano.",
+    "variantes": [
+      "sana"
+    ]
+  },
+  {
     "palabra": "sapo",
     "tipo": "adjetivo",
     "definicion": "Delator, o persona que se mete a contar lo que no debe.",
@@ -2565,6 +2692,25 @@
     "ejemplo": "El show tenía un transformista muy bueno.",
     "variantes": [
       "tranfor"
+    ],
+    "despectivo": true
+  },
+  {
+    "palabra": "tripear",
+    "tipo": "verbo",
+    "definicion": "Disfrutar algo.",
+    "ejemplo": "Me tripeo demasiado esa canción.",
+    "variantes": [
+      "tripeo"
+    ]
+  },
+  {
+    "palabra": "tuki",
+    "tipo": "sustantivo",
+    "definicion": "Joven de barrio con estilo propio, asociado al baile y la música electrónica changa tuki. También se usa como burla.",
+    "ejemplo": "Esa fiesta estaba llena de tukis bailando changa.",
+    "variantes": [
+      "tukis"
     ],
     "despectivo": true
   },
