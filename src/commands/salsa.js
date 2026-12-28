@@ -21,6 +21,9 @@ const nextIntro = createPicker([
   'Esta suena en toda la Baralt:',
   'Agárrate del tubo que viene esta:',
   'Déjala correr, mi pana:',
+  'Escúchala, chamita:',
+  'Ja, weno:',
+  'Vacílate esta pues:',
 ]);
 
 /**
