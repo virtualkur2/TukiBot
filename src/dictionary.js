@@ -42,6 +42,21 @@ for (const entry of words) {
 /** How many words the dictionary defines, not counting their variants. */
 export const wordCount = words.length;
 
+/** Entries that can be offered to someone who did not ask for them. */
+export const showable = words.filter(entry => !entry.despectivo);
+
+/**
+ * Finds the entries with a form that starts with what was typed.
+ *
+ * @param {string} typed Start of a word.
+ * @returns {Entry[]} The entries, each one once, in dictionary order.
+ */
+export function findByPrefix(typed) {
+  const prefix = normalize(typed);
+  return words.filter(entry =>
+    [entry.palabra, ...entry.variantes ?? []].some(form => normalize(form).startsWith(prefix)));
+}
+
 /**
  * Looks a word up in the dictionary.
  *

@@ -103,3 +103,72 @@ test('the command description says how many words there are', () => {
 
   assert.ok(description.includes(` ${words.length} `), description);
 });
+
+/**
+ * Asks `/define` for suggestions, as Discord does while the user types.
+ *
+ * @param {string} typed What is in the field so far.
+ * @returns {Promise<{ name: string, value: string }[]>} The suggestions.
+ */
+async function suggest(typed) {
+  let choices;
+  await define.autocomplete({
+    options: { getFocused: () => typed },
+    respond: async list => {
+      choices = list;
+    },
+  });
+  return choices;
+}
+
+const demeaningWords = words.filter(entry => entry.despectivo).map(entry => entry.palabra);
+
+test('suggests words that start with what was typed, ignoring accents', async () => {
+  const choices = await suggest('CHEV');
+
+  assert.strictEqual(choices[0].value, 'chévere');
+  assert.ok(choices[0].name.startsWith('chévere · Bueno'));
+});
+
+test('a variant suggests its entry, once', async () => {
+  const values = (await suggest('cham')).map(choice => choice.value);
+
+  assert.ok(values.includes('chamo'));
+  assert.strictEqual(new Set(values).size, values.length);
+});
+
+test('suggestions stay within what Discord accepts', async () => {
+  for (const typed of ['', 'c', 'p', 'a']) {
+    const choices = await suggest(typed);
+
+    assert.ok(choices.length <= 25, typed);
+    assert.ok(choices.every(choice => choice.name.length <= 100 && choice.value.length <= 100), typed);
+  }
+});
+
+test('with nothing typed, offers 25 words and none that demean', async () => {
+  const choices = await suggest('');
+
+  assert.strictEqual(choices.length, 25);
+  assert.ok(choices.every(choice => !demeaningWords.includes(choice.value)));
+});
+
+test('a demeaning word is suggested once it is typed', async () => {
+  assert.ok((await suggest('argo')).some(choice => choice.value === 'argolla'));
+});
+
+test('without a word, shows a random one that does not demean', async () => {
+  for (const typed of [null, '   ']) {
+    const shown = (await ask(typed)).embeds[0].toJSON();
+
+    assert.ok(findWord(shown.title), shown.title);
+    assert.ok(!findWord(shown.title).despectivo);
+  }
+});
+
+test('the word is optional and has suggestions', () => {
+  const [option] = define.data.toJSON().options;
+
+  assert.strictEqual(option.required, false);
+  assert.strictEqual(option.autocomplete, true);
+});

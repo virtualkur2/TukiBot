@@ -11,7 +11,7 @@ A Discord bot with Venezuelan slang, built with [discord.js](https://discord.js.
 | `/cachetada [source] [target]` | A slap, with a random GIF from Giphy |
 | `/robar [source] [target]` | A robbery attempt, with a random local GIF |
 | `/mototaxi` | A random moto taxi ride through Caracas |
-| `/define palabra` | Defines a Venezuelan slang word |
+| `/define [palabra]` | Defines a Venezuelan slang word, suggesting words as you type. Without one, shows a random word |
 
 ## Requirements
 

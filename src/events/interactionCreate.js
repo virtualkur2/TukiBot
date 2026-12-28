@@ -27,18 +27,40 @@ async function sendError(interaction) {
 }
 
 /**
+ * Asks a command for its suggestions. These arrive as the user types, so only
+ * failures are logged.
+ *
+ * @param {import('discord.js').AutocompleteInteraction} interaction What is being typed.
+ * @returns {Promise<void>}
+ */
+async function suggest(interaction) {
+  const command = interaction.client.commands.get(interaction.commandName);
+  try {
+    await command?.autocomplete?.(interaction);
+  }
+  catch (error) {
+    log.error('Suggestions failed', { command: interaction.commandName, guildId: interaction.guildId, error });
+  }
+}
+
+/**
  * @type {import('../types.js').Event}
  */
 const interactionCreate = {
   name: Events.InteractionCreate,
   /**
    * Runs the matching command and logs its result and duration.
-   * Interactions that are not slash commands are ignored.
+   * It also passes on requests for suggestions while the user types. Other
+   * interactions are ignored.
    *
    * @param {import('discord.js').Interaction} interaction What Discord sent.
    * @returns {Promise<void>}
    */
   async execute(interaction) {
+    if (interaction.isAutocomplete?.()) {
+      await suggest(interaction);
+      return;
+    }
     if (!interaction.isChatInputCommand()) {
       return;
     }
