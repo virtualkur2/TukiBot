@@ -101,6 +101,9 @@ The words are in `src/data/venezolanismos.json`, one entry each, with `palabra`,
 forms that find the same entry, and `despectivo` to add a note to a demeaning
 word. The definitions were written for this bot.
 
+`/define` shows the number of words in its description. Discord only updates it
+when you run `npm run deploy`, so run that after adding words.
+
 ## License
 
 MIT

@@ -1,5 +1,38 @@
 [
   {
+    "palabra": "achantado",
+    "tipo": "adjetivo",
+    "definicion": "Persona dejada, sin ánimo ni ganas de hacer nada.",
+    "ejemplo": "Muévete, que estás muy achantado.",
+    "variantes": [
+      "achantada"
+    ]
+  },
+  {
+    "palabra": "agite",
+    "tipo": "sustantivo masculino",
+    "definicion": "Apuro, nervios o ajetreo. También se le dice así a quien vive acelerado.",
+    "ejemplo": "¿Cuál es el agite? Todavía hay tiempo."
+  },
+  {
+    "palabra": "alebrestarse",
+    "tipo": "verbo",
+    "definicion": "Alborotarse, ponerse rebelde o no hacer caso.",
+    "ejemplo": "No te alebrestes, que era jugando."
+  },
+  {
+    "palabra": "amapuche",
+    "tipo": "sustantivo masculino",
+    "definicion": "Muestra de cariño con abrazos y mimos.",
+    "ejemplo": "Ven acá y dame mi amapuche."
+  },
+  {
+    "palabra": "apartaco",
+    "tipo": "sustantivo masculino",
+    "definicion": "Apartamento pequeño, o el lugar donde uno vive.",
+    "ejemplo": "Cae por el apartaco esta noche."
+  },
+  {
     "palabra": "arepa",
     "tipo": "sustantivo femenino",
     "definicion": "Torta redonda de masa de maíz, asada o frita. Se come sola o rellena, y es la base de la mesa venezolana.",
@@ -13,6 +46,12 @@
     "despectivo": true
   },
   {
+    "palabra": "arrechera",
+    "tipo": "sustantivo femenino",
+    "definicion": "Rabia o enojo muy fuerte.",
+    "ejemplo": "Agarré una arrechera cuando se fue la luz."
+  },
+  {
     "palabra": "arrecho",
     "tipo": "adjetivo",
     "definicion": "Molesto, con mucha rabia. También se dice de algo muy bueno o de alguien que destaca en lo que hace.",
@@ -22,10 +61,11 @@
     ]
   },
   {
-    "palabra": "arrechera",
-    "tipo": "sustantivo femenino",
-    "definicion": "Rabia o enojo muy fuerte.",
-    "ejemplo": "Agarré una arrechera cuando se fue la luz."
+    "palabra": "bagre",
+    "tipo": "sustantivo masculino",
+    "definicion": "Forma despectiva de llamar a una persona que se considera fea. El bagre es, además, un pez de río.",
+    "ejemplo": "Se burlaron llamándolo bagre.",
+    "despectivo": true
   },
   {
     "palabra": "balurdo",
@@ -35,6 +75,12 @@
     "variantes": [
       "balurda"
     ]
+  },
+  {
+    "palabra": "bemba",
+    "tipo": "sustantivo femenino",
+    "definicion": "Labios gruesos o boca grande.",
+    "ejemplo": "Se cayó y quedó con la bemba hinchada."
   },
   {
     "palabra": "bochinche",
@@ -55,6 +101,21 @@
     "ejemplo": "Esta noche hay bonche en casa de Carlos."
   },
   {
+    "palabra": "brother",
+    "tipo": "sustantivo",
+    "definicion": "Amigo cercano. Viene del inglés.",
+    "ejemplo": "¿Qué más, mi brother?"
+  },
+  {
+    "palabra": "buitre",
+    "tipo": "sustantivo",
+    "definicion": "Persona aprovechada que está pendiente de lo ajeno, o quien ronda a la pareja de otro.",
+    "ejemplo": "No seas buitre, ella tiene novio.",
+    "variantes": [
+      "buitra"
+    ]
+  },
+  {
     "palabra": "bululú",
     "tipo": "sustantivo masculino",
     "definicion": "Gentío alborotado, tumulto.",
@@ -65,6 +126,12 @@
     "tipo": "adverbio",
     "definicion": "Mucho o muy.",
     "ejemplo": "Esa película es burda de buena."
+  },
+  {
+    "palabra": "cachapa",
+    "tipo": "sustantivo femenino",
+    "definicion": "Torta de maíz tierno molido, hecha en budare, que se suele comer con queso de mano.",
+    "ejemplo": "Paramos en la carretera a comer cachapa."
   },
   {
     "palabra": "cachifo",
@@ -98,6 +165,12 @@
     ]
   },
   {
+    "palabra": "chalequear",
+    "tipo": "verbo",
+    "definicion": "Burlarse de alguien una y otra vez para molestarlo.",
+    "ejemplo": "Me chalequearon toda la tarde por el corte."
+  },
+  {
     "palabra": "chamba",
     "tipo": "sustantivo femenino",
     "definicion": "Trabajo, empleo.",
@@ -113,10 +186,25 @@
     ]
   },
   {
+    "palabra": "chéchere",
+    "tipo": "sustantivo masculino",
+    "definicion": "Objeto viejo o de poco valor.",
+    "ejemplo": "Ese cuarto está lleno de chécheres.",
+    "variantes": [
+      "chécheres"
+    ]
+  },
+  {
     "palabra": "chévere",
     "tipo": "adjetivo",
     "definicion": "Bueno, agradable, que gusta. También sirve para decir que sí o que todo está bien.",
     "ejemplo": "La pasamos chévere en la playa."
+  },
+  {
+    "palabra": "chicha",
+    "tipo": "sustantivo femenino",
+    "definicion": "Bebida espesa y dulce de arroz, servida bien fría, con canela y leche condensada.",
+    "ejemplo": "Me provoca una chicha."
   },
   {
     "palabra": "chimbo",
@@ -128,6 +216,18 @@
     ]
   },
   {
+    "palabra": "chinchorro",
+    "tipo": "sustantivo masculino",
+    "definicion": "Hamaca tejida en forma de red.",
+    "ejemplo": "Me eché una siesta en el chinchorro."
+  },
+  {
+    "palabra": "chivo",
+    "tipo": "sustantivo masculino",
+    "definicion": "El que manda, o alguien con mucho poder en un sitio.",
+    "ejemplo": "Habla con el chivo de la oficina."
+  },
+  {
     "palabra": "chola",
     "tipo": "sustantivo femenino",
     "definicion": "Sandalia sencilla para andar en casa o en la playa. «Meter la chola» es acelerar.",
@@ -137,10 +237,22 @@
     ]
   },
   {
+    "palabra": "chopo",
+    "tipo": "sustantivo masculino",
+    "definicion": "Arma de fuego de fabricación casera.",
+    "ejemplo": "Lo agarraron con un chopo."
+  },
+  {
     "palabra": "choro",
     "tipo": "sustantivo masculino",
     "definicion": "Ladrón, ratero.",
     "ejemplo": "Un choro le quitó el teléfono."
+  },
+  {
+    "palabra": "chuzo",
+    "tipo": "sustantivo masculino",
+    "definicion": "Arma punzante improvisada. También algo de muy mala calidad.",
+    "ejemplo": "Ese carro es un chuzo."
   },
   {
     "palabra": "coba",
@@ -149,10 +261,37 @@
     "ejemplo": "No me caigas a coba."
   },
   {
+    "palabra": "cola",
+    "tipo": "sustantivo femenino",
+    "definicion": "Aventón en un vehículo. También una fila de gente o un tranque de tráfico.",
+    "ejemplo": "¿Me das la cola hasta el metro?"
+  },
+  {
+    "palabra": "colear",
+    "tipo": "verbo",
+    "definicion": "Meterse o meter a alguien donde no le toca, sin hacer fila o sin invitación.",
+    "ejemplo": "Nos coleamos en la fiesta.",
+    "variantes": [
+      "colearse"
+    ]
+  },
+  {
+    "palabra": "coleto",
+    "tipo": "sustantivo masculino",
+    "definicion": "Trapo o mopa para limpiar el piso.",
+    "ejemplo": "Pásale coleto a la cocina."
+  },
+  {
     "palabra": "cónchale",
     "tipo": "interjección",
     "definicion": "Expresa sorpresa, lástima o fastidio sin decir una grosería.",
     "ejemplo": "¡Cónchale, se me olvidó!"
+  },
+  {
+    "palabra": "convive",
+    "tipo": "sustantivo",
+    "definicion": "Compañero o conocido de la misma zona. Se usa mucho en el habla de calle.",
+    "ejemplo": "Háblame, convive."
   },
   {
     "palabra": "coroto",
@@ -171,10 +310,43 @@
     "despectivo": true
   },
   {
+    "palabra": "culebra",
+    "tipo": "sustantivo femenino",
+    "definicion": "Problema o enemistad pendiente con alguien. También una deuda.",
+    "ejemplo": "Ese tiene una culebra con la gente del otro bloque."
+  },
+  {
     "palabra": "culillo",
     "tipo": "sustantivo masculino",
     "definicion": "Miedo, susto.",
     "ejemplo": "Me dio culillo pasar por ahí de noche."
+  },
+  {
+    "palabra": "curda",
+    "tipo": "sustantivo femenino",
+    "definicion": "Borrachera, o la bebida alcohólica.",
+    "ejemplo": "Compren la curda para la fiesta."
+  },
+  {
+    "palabra": "despelote",
+    "tipo": "sustantivo masculino",
+    "definicion": "Desorden o caos total.",
+    "ejemplo": "La mudanza fue un despelote."
+  },
+  {
+    "palabra": "empatarse",
+    "tipo": "verbo",
+    "definicion": "Hacerse novios.",
+    "ejemplo": "Se empataron en carnaval."
+  },
+  {
+    "palabra": "encanado",
+    "tipo": "adjetivo",
+    "definicion": "Que está preso.",
+    "ejemplo": "Su primo sigue encanado.",
+    "variantes": [
+      "encanada"
+    ]
   },
   {
     "palabra": "gafo",
@@ -201,10 +373,22 @@
     "ejemplo": "Dejen la guachafita y pongan atención."
   },
   {
+    "palabra": "guachimán",
+    "tipo": "sustantivo masculino",
+    "definicion": "Vigilante. Viene del inglés «watchman».",
+    "ejemplo": "Avísale al guachimán que vamos a salir."
+  },
+  {
     "palabra": "guáramo",
     "tipo": "sustantivo masculino",
     "definicion": "Valor, temple y ganas para enfrentar algo difícil.",
     "ejemplo": "Hay que tener guáramo para montar ese negocio."
+  },
+  {
+    "palabra": "guarapo",
+    "tipo": "sustantivo masculino",
+    "definicion": "Bebida de papelón o jugo de caña. También un café muy aguado.",
+    "ejemplo": "Un guarapo bien frío para el calor."
   },
   {
     "palabra": "guayoyo",
@@ -240,10 +424,31 @@
     "ejemplo": "En la fiesta bailaron joropo."
   },
   {
+    "palabra": "jurungar",
+    "tipo": "verbo",
+    "definicion": "Revisar o tocar buscando algo, muchas veces sin permiso.",
+    "ejemplo": "Deja de jurungar mi bolso."
+  },
+  {
     "palabra": "ladilla",
     "tipo": "sustantivo femenino",
     "definicion": "Parásito del vello púbico. Por extensión, persona o cosa muy fastidiosa, y también el aburrimiento.",
     "ejemplo": "¡Qué ladilla esta cola!"
+  },
+  {
+    "palabra": "limpio",
+    "tipo": "adjetivo",
+    "definicion": "Sin dinero.",
+    "ejemplo": "Hoy no salgo, estoy limpio.",
+    "variantes": [
+      "limpia"
+    ]
+  },
+  {
+    "palabra": "llave",
+    "tipo": "sustantivo femenino",
+    "definicion": "Amigo muy cercano, de confianza.",
+    "ejemplo": "Ese es mi llave."
   },
   {
     "palabra": "luca",
@@ -261,10 +466,43 @@
     "ejemplo": "No te metas con ese malandro."
   },
   {
+    "palabra": "martillo",
+    "tipo": "sustantivo masculino",
+    "definicion": "Persona que siempre está pidiendo prestado o regalado.",
+    "ejemplo": "Ahí viene el martillo, esconde los cigarros."
+  },
+  {
+    "palabra": "matraquear",
+    "tipo": "verbo",
+    "definicion": "Exigir dinero un funcionario para no multar o para dejar pasar.",
+    "ejemplo": "Lo matraquearon en la alcabala."
+  },
+  {
+    "palabra": "metiche",
+    "tipo": "adjetivo",
+    "definicion": "Persona que se mete en lo que no le importa.",
+    "ejemplo": "La vecina es muy metiche."
+  },
+  {
+    "palabra": "mojón",
+    "tipo": "sustantivo masculino",
+    "definicion": "Mentira. También un trozo de excremento.",
+    "ejemplo": "Eso que te contó es puro mojón."
+  },
+  {
     "palabra": "mosca",
     "tipo": "interjección",
     "definicion": "Aviso para estar alerta. «Estar mosca» es estar atento o desconfiar.",
     "ejemplo": "¡Mosca con el escalón!"
+  },
+  {
+    "palabra": "musiú",
+    "tipo": "sustantivo",
+    "definicion": "Extranjero, sobre todo de piel clara o que habla otro idioma.",
+    "ejemplo": "El musiú preguntó cómo llegar al Ávila.",
+    "variantes": [
+      "musiúa"
+    ]
   },
   {
     "palabra": "na'guara",
@@ -282,16 +520,91 @@
     "ejemplo": "Me dieron un pan de ñapa."
   },
   {
+    "palabra": "pacheco",
+    "tipo": "sustantivo masculino",
+    "definicion": "Frío. Se usa sobre todo para el de fin de año en Caracas.",
+    "ejemplo": "Llegó Pacheco, saca el suéter."
+  },
+  {
+    "palabra": "paco",
+    "tipo": "sustantivo masculino",
+    "definicion": "Policía.",
+    "ejemplo": "Corre, que vienen los pacos.",
+    "variantes": [
+      "pacos"
+    ]
+  },
+  {
+    "palabra": "palanca",
+    "tipo": "sustantivo femenino",
+    "definicion": "Persona influyente que ayuda a conseguir algo.",
+    "ejemplo": "Entró al ministerio por palanca."
+  },
+  {
     "palabra": "pana",
     "tipo": "sustantivo",
     "definicion": "Amigo de confianza.",
     "ejemplo": "Él es mi pana desde el liceo."
   },
   {
+    "palabra": "pasapalo",
+    "tipo": "sustantivo masculino",
+    "definicion": "Bocadillo que se sirve en fiestas para acompañar la bebida.",
+    "ejemplo": "Los tequeños son el mejor pasapalo.",
+    "variantes": [
+      "pasapalos"
+    ]
+  },
+  {
     "palabra": "pava",
     "tipo": "sustantivo femenino",
     "definicion": "Mala suerte.",
     "ejemplo": "Pasar por debajo de esa escalera trae pava."
+  },
+  {
+    "palabra": "pavoso",
+    "tipo": "adjetivo",
+    "definicion": "Que trae o tiene mala suerte. También algo pasado de moda o de mal gusto.",
+    "ejemplo": "Ni nombres eso, que es pavoso.",
+    "variantes": [
+      "pavosa"
+    ]
+  },
+  {
+    "palabra": "pea",
+    "tipo": "sustantivo femenino",
+    "definicion": "Borrachera.",
+    "ejemplo": "Agarró una pea en la boda."
+  },
+  {
+    "palabra": "pecueca",
+    "tipo": "sustantivo femenino",
+    "definicion": "Mal olor de los pies.",
+    "ejemplo": "Ponte las medias, que hay pecueca."
+  },
+  {
+    "palabra": "pendejo",
+    "tipo": "adjetivo",
+    "definicion": "Tonto, o persona de la que se aprovechan fácil. Es una palabra fuerte.",
+    "ejemplo": "No soy tan pendejo para creerte.",
+    "variantes": [
+      "pendeja"
+    ]
+  },
+  {
+    "palabra": "perol",
+    "tipo": "sustantivo masculino",
+    "definicion": "Cualquier cosa o aparato, sobre todo si está viejo. También una olla.",
+    "ejemplo": "Bota ese perol, que ya no prende.",
+    "variantes": [
+      "peroles"
+    ]
+  },
+  {
+    "palabra": "piche",
+    "tipo": "adjetivo",
+    "definicion": "Que está dañado o huele mal. También algo de poco valor.",
+    "ejemplo": "La leche está piche."
   },
   {
     "palabra": "pichirre",
@@ -306,10 +619,29 @@
     "ejemplo": "¡Pilas, que viene el autobús!"
   },
   {
+    "palabra": "pure",
+    "tipo": "sustantivo",
+    "definicion": "Padre o madre. También una persona mayor.",
+    "ejemplo": "Mis puros no me dejan ir.",
+    "variantes": [
+      "puro",
+      "pura"
+    ]
+  },
+  {
     "palabra": "rumba",
     "tipo": "sustantivo femenino",
     "definicion": "Fiesta con música y baile.",
     "ejemplo": "La rumba duró hasta el amanecer."
+  },
+  {
+    "palabra": "sapo",
+    "tipo": "adjetivo",
+    "definicion": "Delator, o persona que se mete a contar lo que no debe.",
+    "ejemplo": "No seas sapo y quédate callado.",
+    "variantes": [
+      "sapa"
+    ]
   },
   {
     "palabra": "sifrino",
@@ -321,6 +653,12 @@
     ]
   },
   {
+    "palabra": "taguara",
+    "tipo": "sustantivo femenino",
+    "definicion": "Bar o local pequeño y modesto.",
+    "ejemplo": "Nos tomamos algo en la taguara de la esquina."
+  },
+  {
     "palabra": "tombo",
     "tipo": "sustantivo masculino",
     "definicion": "Policía.",
@@ -328,6 +666,12 @@
     "variantes": [
       "tombos"
     ]
+  },
+  {
+    "palabra": "vacilón",
+    "tipo": "sustantivo masculino",
+    "definicion": "Broma o diversión. También alguien muy divertido.",
+    "ejemplo": "El viaje fue un vacilón."
   },
   {
     "palabra": "vaina",
