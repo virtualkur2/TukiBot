@@ -1005,6 +1005,12 @@
     ]
   },
   {
+    "palabra": "épale",
+    "tipo": "interjección",
+    "definicion": "Saludo informal, o forma de llamar la atención de alguien.",
+    "ejemplo": "¡Épale! ¿Qué más?"
+  },
+  {
     "palabra": "esguañinga'o",
     "tipo": "adjetivo",
     "definicion": "Roto, desarmado o que ya no sirve.",
@@ -1572,6 +1578,16 @@
     "ejemplo": "Lo matraquearon en la alcabala."
   },
   {
+    "palabra": "menol",
+    "tipo": "sustantivo",
+    "definicion": "Forma callejera de decir «menor»: un muchacho o joven. También se usa para dirigirse a cualquiera, como «chamo».",
+    "ejemplo": "¿Qué es lo que, menol?",
+    "variantes": [
+      "menor",
+      "menores"
+    ]
+  },
+  {
     "palabra": "metiche",
     "tipo": "adjetivo",
     "definicion": "Persona que se mete en lo que no le importa.",
@@ -1584,6 +1600,15 @@
     "ejemplo": "Jugábamos metras en el patio.",
     "variantes": [
       "metras"
+    ]
+  },
+  {
+    "palabra": "mielda",
+    "tipo": "interjección",
+    "definicion": "Pronunciación callejera de «mierda». Expresa sorpresa o fastidio; es una grosería.",
+    "ejemplo": "¡Mielda, se me quedaron las llaves!",
+    "variantes": [
+      "mierda"
     ]
   },
   {
@@ -2154,6 +2179,12 @@
     "ejemplo": "El paseo estuvo de pinga."
   },
   {
+    "palabra": "pira",
+    "tipo": "sustantivo femenino",
+    "definicion": "Huida o salida rápida. «Irse de pira» es marcharse o escaparse.",
+    "ejemplo": "Se puso feo y nos fuimos de pira."
+  },
+  {
     "palabra": "pisos",
     "tipo": "sustantivo masculino",
     "definicion": "Zapatos.",
@@ -2170,6 +2201,12 @@
     "tipo": "sustantivo masculino",
     "definicion": "Golpe dado con una plana.",
     "ejemplo": "Le dieron un planazo."
+  },
+  {
+    "palabra": "plomo",
+    "tipo": "interjección",
+    "definicion": "Para dar ánimo o luz verde: dale, vamos. «Echar plomo» es disparar.",
+    "ejemplo": "¿Arrancamos? ¡Plomo!"
   },
   {
     "palabra": "pollo",
@@ -2195,6 +2232,12 @@
       "puro",
       "pura"
     ]
+  },
+  {
+    "palabra": "qlq",
+    "tipo": "interjección",
+    "definicion": "Abreviatura de «qué es lo que», un saludo de calle.",
+    "ejemplo": "QLQ, menol, ¿todo bien?"
   },
   {
     "palabra": "queda'o",
@@ -2224,6 +2267,12 @@
       "quesuo",
       "quesudo"
     ]
+  },
+  {
+    "palabra": "quieto",
+    "tipo": "sustantivo masculino",
+    "definicion": "Atraco. «Echar un quieto» es robar a alguien a la fuerza.",
+    "ejemplo": "Le echaron un quieto en la parada."
   },
   {
     "palabra": "quinchoncho",
@@ -2361,6 +2410,12 @@
     ]
   },
   {
+    "palabra": "sampar",
+    "tipo": "verbo",
+    "definicion": "Dar un golpe, o poner o soltar algo con fuerza.",
+    "ejemplo": "Le sampó una cachetada."
+  },
+  {
     "palabra": "sapo",
     "tipo": "adjetivo",
     "definicion": "Delator, o persona que se mete a contar lo que no debe.",
@@ -2389,6 +2444,12 @@
     "tipo": "verbo",
     "definicion": "Forma vulgar de decir tener relaciones sexuales.",
     "ejemplo": "En la calle, «singar» es una grosería."
+  },
+  {
+    "palabra": "sisa",
+    "tipo": "interjección",
+    "definicion": "Sí, claro, por supuesto.",
+    "ejemplo": "¿Vas para la rumba? ¡Sisa!"
   },
   {
     "palabra": "sóbate",
@@ -2654,6 +2715,15 @@
     "tipo": "sustantivo masculino",
     "definicion": "Desmayo o malestar repentino.",
     "ejemplo": "Casi me da un yeyo con esa factura."
+  },
+  {
+    "palabra": "yunta",
+    "tipo": "sustantivo",
+    "definicion": "Amigo muy cercano o compañero inseparable.",
+    "ejemplo": "Ese es mi yunta desde chamo.",
+    "variantes": [
+      "yuntas"
+    ]
   },
   {
     "palabra": "zagaletón",
