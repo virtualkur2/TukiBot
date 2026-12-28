@@ -1,10 +1,11 @@
-const test = require('node:test');
-const assert = require('node:assert');
-const { inspect } = require('node:util');
+import test from 'node:test';
+import assert from 'node:assert';
+import { inspect } from 'node:util';
 
 const FAKE_KEY = 'FAKEKEY1234567890';
 process.env.GIPHY_API_KEY = FAKE_KEY;
-const giphyClient = require('../src/giphyClient');
+// Loaded here, not with `import` at the top, so that it sees the fake key.
+const { default: giphyClient } = await import('../src/giphyClient.js');
 
 test('a failed search does not expose the API key', async (t) => {
   t.mock.method(global, 'fetch', async () => ({

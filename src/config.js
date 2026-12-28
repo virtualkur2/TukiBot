@@ -6,7 +6,7 @@
  * @returns {Record<string, string>} The values, trimmed, keyed by name.
  * @throws {Error} If any setting is missing or blank. The message names all of them.
  */
-function requireEnv(names, env = process.env) {
+export function requireEnv(names, env = process.env) {
   /** @type {Record<string, string>} */
   const values = {};
   const missing = [];
@@ -22,5 +22,3 @@ function requireEnv(names, env = process.env) {
   }
   return values;
 }
-
-module.exports = { requireEnv };

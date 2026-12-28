@@ -1,8 +1,8 @@
-const { ActivityType, Events } = require('discord.js');
-const log = require('../logger');
+import { ActivityType, Events } from 'discord.js';
+import * as log from '../logger.js';
 
 /**
- * @type {import('../types').Event}
+ * @type {import('../types.js').Event}
  */
 const ready = {
   name: Events.ClientReady,
@@ -19,4 +19,4 @@ const ready = {
   },
 };
 
-module.exports = ready;
+export default ready;

@@ -1,5 +1,5 @@
-// Preloaded with `node -r`: makes Discord reject the login.
-const { Client } = require('discord.js');
+// Preloaded with `node --import`: makes Discord reject the login.
+import { Client } from 'discord.js';
 
 /**
  * Replaces the login so that it fails.

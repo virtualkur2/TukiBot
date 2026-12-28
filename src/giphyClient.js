@@ -1,4 +1,4 @@
-const { GiphyFetch } = require('@giphy/js-fetch-api');
+import { GiphyFetch } from '@giphy/js-fetch-api';
 
 const apiKey = process.env.GIPHY_API_KEY;
 const gf = new GiphyFetch(apiKey);
@@ -28,4 +28,4 @@ const giphyClient = {
   },
 };
 
-module.exports = giphyClient;
+export default giphyClient;

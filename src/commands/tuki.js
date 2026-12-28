@@ -1,5 +1,5 @@
-const { SlashCommandBuilder } = require('discord.js');
-const { createPicker } = require('../utils');
+import { SlashCommandBuilder } from 'discord.js';
+import { createPicker } from '../utils/index.js';
 
 const saludos = [
   'Háblame',
@@ -19,7 +19,7 @@ const saludos = [
 const nextSaludo = createPicker(saludos);
 
 /**
- * @type {import('../types').Command}
+ * @type {import('../types.js').Command}
  */
 const tuki = {
   data: new SlashCommandBuilder()
@@ -37,4 +37,4 @@ const tuki = {
   },
 };
 
-module.exports = tuki;
+export default tuki;

@@ -1,6 +1,6 @@
-const test = require('node:test');
-const assert = require('node:assert');
-const { requireEnv } = require('../src/config');
+import test from 'node:test';
+import assert from 'node:assert';
+import { requireEnv } from '../src/config.js';
 
 test('returns the requested settings, trimmed', () => {
   assert.deepStrictEqual(requireEnv(['A', 'B'], { A: ' 1 ', B: '2' }), { A: '1', B: '2' });

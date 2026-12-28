@@ -1,6 +1,6 @@
-const test = require('node:test');
-const assert = require('node:assert');
-const { createPicker } = require('../src/utils');
+import test from 'node:test';
+import assert from 'node:assert';
+import { createPicker } from '../src/utils/index.js';
 
 test('hands out every item once before repeating any', () => {
   const items = ['a', 'b', 'c', 'd'];

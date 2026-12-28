@@ -1,8 +1,8 @@
-const test = require('node:test');
-const assert = require('node:assert');
-const { EventEmitter } = require('node:events');
-const { Events } = require('discord.js');
-const { registerSafetyHandlers } = require('../src/safety');
+import test from 'node:test';
+import assert from 'node:assert';
+import { EventEmitter } from 'node:events';
+import { Events } from 'discord.js';
+import { registerSafetyHandlers } from '../src/safety.js';
 
 /**
  * Registers the handlers on a fake client and process.

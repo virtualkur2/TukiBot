@@ -1,15 +1,15 @@
-const js = require('@eslint/js');
-const stylistic = require('@stylistic/eslint-plugin');
-const globals = require('globals');
+import js from '@eslint/js';
+import stylistic from '@stylistic/eslint-plugin';
+import globals from 'globals';
 
-module.exports = [
+export default [
   js.configs.recommended,
   {
     plugins: { '@stylistic': stylistic },
     languageOptions: {
       ecmaVersion: 'latest',
-      sourceType: 'commonjs',
-      globals: globals.node,
+      sourceType: 'module',
+      globals: globals.nodeBuiltin,
     },
     rules: {
       'curly': ['error', 'multi-line', 'consistent'],
