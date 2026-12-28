@@ -1614,6 +1614,15 @@
     "ejemplo": "Eso fue solo un machuque."
   },
   {
+    "palabra": "macundales",
+    "tipo": "sustantivo masculino",
+    "definicion": "Las cosas, trastos o herramientas de una persona. Parecido a «corotos».",
+    "ejemplo": "Recoge tus macundales, que nos vamos.",
+    "variantes": [
+      "macundal"
+    ]
+  },
+  {
     "palabra": "malandro",
     "tipo": "sustantivo masculino",
     "definicion": "Delincuente, o persona con actitud y habla de calle.",
@@ -2389,6 +2398,19 @@
     "tipo": "sustantivo masculino",
     "definicion": "Flema que se escupe, gargajo. También el ave.",
     "ejemplo": "Qué asco, escupió un pollo."
+  },
+  {
+    "palabra": "poncháo",
+    "tipo": "adjetivo",
+    "definicion": "En béisbol, el bateador que queda fuera al acumular tres strikes. En la calle, quien fracasa, sale rechazado o se queda por fuera.",
+    "ejemplo": "La invité a salir y quedé poncháo.",
+    "variantes": [
+      "poncha'o",
+      "ponchá",
+      "ponchado",
+      "ponchada",
+      "ponchar"
+    ]
   },
   {
     "palabra": "portu",
