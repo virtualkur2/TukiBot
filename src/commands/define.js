@@ -8,7 +8,7 @@ const NOTE = 'Nota: recogemos la palabra tal como se usa en la calle. ' +
 const nextNotFound = createPicker([
   'Épale, menol, esa palabra no la cargo en la libreta. Pregunta otra, pues.',
   'Coño, el mío, me dejaste en el sitio. Esa no me la sé.',
-  '¿Qué es eso, causa? Aquí en el barrio nadie habla así.',
+  '¿Qué es eso, mi pana? Aquí en el barrio nadie habla así.',
   'Tas inventando, menol. Esa vaina no existe en mi diccionario.',
   'Ni idea, convive. Pregúntale al pure de la bodega.',
   'Bájale dos, que esa palabra no me ha llegado todavía.',
