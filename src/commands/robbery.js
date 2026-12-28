@@ -6,6 +6,9 @@ const messageNoGif = 'Mielda menol, me caí con los kilos';
 const robberyPath = path.join(__dirname, '../assets/robbery');
 const nextGif = createPicker(fs.readdirSync(robberyPath).filter(file => file.endsWith('.gif')));
 
+/**
+ * @type {import('../types').Command}
+ */
 const robbery = {
   data: new SlashCommandBuilder()
     .setName('robar')
@@ -18,6 +21,12 @@ const robbery = {
       option.setName('target')
         .setDescription('Yunta 2'),
     ),
+  /**
+   * Posts a random local robbery GIF, naming the users given in the options.
+   *
+   * @param {import('discord.js').ChatInputCommandInteraction} interaction The slash command received.
+   * @returns {Promise<unknown>}
+   */
   async execute(interaction) {
     const source = interaction.options.getUser('source');
     const target = interaction.options.getUser('target');

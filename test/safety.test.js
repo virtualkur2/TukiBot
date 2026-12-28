@@ -4,6 +4,12 @@ const { EventEmitter } = require('node:events');
 const { Events } = require('discord.js');
 const { registerSafetyHandlers } = require('../src/safety');
 
+/**
+ * Registers the handlers on a fake client and process.
+ *
+ * @param {import('node:test').TestContext} t Test context, used to silence the logs.
+ * @returns {{ client: any, proc: any, calls: string[] }} The fakes, and the calls made to them.
+ */
 function setup(t) {
   t.mock.method(console, 'log', () => null);
   t.mock.method(console, 'error', () => null);
