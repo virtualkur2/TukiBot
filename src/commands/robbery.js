@@ -1,13 +1,13 @@
-const { SlashCommandBuilder, AttachmentBuilder } = require('discord.js');
-const path = require('path');
-const fs = require('fs');
-const { createPicker } = require('../utils');
+import { SlashCommandBuilder, AttachmentBuilder } from 'discord.js';
+import path from 'node:path';
+import fs from 'node:fs';
+import { createPicker } from '../utils/index.js';
 const messageNoGif = 'Mielda menol, me caí con los kilos';
-const robberyPath = path.join(__dirname, '../assets/robbery');
+const robberyPath = path.join(import.meta.dirname, '../assets/robbery');
 const nextGif = createPicker(fs.readdirSync(robberyPath).filter(file => file.endsWith('.gif')));
 
 /**
- * @type {import('../types').Command}
+ * @type {import('../types.js').Command}
  */
 const robbery = {
   data: new SlashCommandBuilder()
@@ -49,4 +49,4 @@ const robbery = {
   },
 };
 
-module.exports = robbery;
+export default robbery;

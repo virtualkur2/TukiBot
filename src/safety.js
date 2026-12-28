@@ -1,5 +1,5 @@
-const { Events } = require('discord.js');
-const log = require('./logger');
+import { Events } from 'discord.js';
+import * as log from './logger.js';
 
 /**
  * Logs connection changes and errors, and disconnects cleanly on SIGINT or SIGTERM.
@@ -9,7 +9,7 @@ const log = require('./logger');
  * @param {NodeJS.Process} [proc] Process to attach to. Replaced in tests.
  * @returns {void}
  */
-function registerSafetyHandlers(client, proc = process) {
+export function registerSafetyHandlers(client, proc = process) {
   // An 'error' event without a listener would stop the process.
   client.on(Events.Error, error => log.error('Discord client error', { error }));
   client.on(Events.Warn, detail => log.warn('Discord warning', { detail }));
@@ -41,5 +41,3 @@ function registerSafetyHandlers(client, proc = process) {
     });
   }
 }
-
-module.exports = { registerSafetyHandlers };

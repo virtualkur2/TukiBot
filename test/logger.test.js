@@ -1,7 +1,7 @@
-const test = require('node:test');
-const assert = require('node:assert');
-const { DiscordAPIError } = require('discord.js');
-const log = require('../src/logger');
+import test from 'node:test';
+import assert from 'node:assert';
+import { DiscordAPIError } from 'discord.js';
+import * as log from '../src/logger.js';
 
 /**
  * Collects the lines written to the console during a test.

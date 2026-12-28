@@ -1,7 +1,7 @@
-const test = require('node:test');
-const assert = require('node:assert');
-const path = require('node:path');
-const { spawnSync } = require('node:child_process');
+import test from 'node:test';
+import assert from 'node:assert';
+import path from 'node:path';
+import { spawnSync } from 'node:child_process';
 
 /**
  * Runs the deploy script with the upload to Discord faked.
@@ -12,7 +12,7 @@ const { spawnSync } = require('node:child_process');
 function deploy(guilds) {
   return spawnSync(
     process.execPath,
-    ['-r', path.join(__dirname, 'helpers/fakeRest.js'), path.join(__dirname, '../src/deploy-commands.js')],
+    ['--import', import.meta.resolve('./helpers/fakeRest.js'), path.join(import.meta.dirname, '../src/deploy-commands.js')],
     {
       env: { ...process.env, DISCORD_BOT_TOKEN: 'x', DISCORD_CLIENT_ID: '1', GUILDS: guilds, GIPHY_API_KEY: 'x' },
       encoding: 'utf8',

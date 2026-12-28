@@ -32,7 +32,7 @@ function redact(text) {
  * @returns {{ message: string, name?: string, code?: string | number, status?: number, stack?: string }}
  *   A copy that is safe to log.
  */
-function serializeError(error) {
+export function serializeError(error) {
   if (!(error instanceof Error)) return { message: redact(error) };
   return {
     name: error.name,
@@ -58,30 +58,27 @@ function write(stream, severity, message, { error, ...fields } = {}) {
   console[stream](JSON.stringify(entry));
 }
 
-module.exports = {
-  /**
-   * Logs a normal event.
-   *
-   * @param {string} message What happened.
-   * @param {LogFields} [fields] Extra data for the entry.
-   * @returns {void}
-   */
-  info: (message, fields) => write('log', 'INFO', message, fields),
-  /**
-   * Logs something unexpected that the bot can live with.
-   *
-   * @param {string} message What happened.
-   * @param {LogFields} [fields] Extra data for the entry.
-   * @returns {void}
-   */
-  warn: (message, fields) => write('log', 'WARNING', message, fields),
-  /**
-   * Logs a failure.
-   *
-   * @param {string} message What happened.
-   * @param {LogFields} [fields] Extra data for the entry.
-   * @returns {void}
-   */
-  error: (message, fields) => write('error', 'ERROR', message, fields),
-  serializeError,
-};
+/**
+ * Logs a normal event.
+ *
+ * @param {string} message What happened.
+ * @param {LogFields} [fields] Extra data for the entry.
+ * @returns {void}
+ */
+export const info = (message, fields) => write('log', 'INFO', message, fields);
+/**
+ * Logs something unexpected that the bot can live with.
+ *
+ * @param {string} message What happened.
+ * @param {LogFields} [fields] Extra data for the entry.
+ * @returns {void}
+ */
+export const warn = (message, fields) => write('log', 'WARNING', message, fields);
+/**
+ * Logs a failure.
+ *
+ * @param {string} message What happened.
+ * @param {LogFields} [fields] Extra data for the entry.
+ * @returns {void}
+ */
+export const error = (message, fields) => write('error', 'ERROR', message, fields);

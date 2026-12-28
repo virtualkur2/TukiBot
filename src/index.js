@@ -1,11 +1,13 @@
-const { Client, GatewayIntentBits, Collection } = require('discord.js');
-const fs = require('node:fs');
-const path = require('node:path');
-const { requireEnv } = require('./config');
-const { loadCommands } = require('./loadCommands');
-const log = require('./logger');
-const { registerSafetyHandlers } = require('./safety');
-require('dotenv').config();
+// First, so that the settings in .env exist before any other module runs.
+import 'dotenv/config';
+import fs from 'node:fs';
+import path from 'node:path';
+import { pathToFileURL } from 'node:url';
+import { Client, GatewayIntentBits, Collection } from 'discord.js';
+import { requireEnv } from './config.js';
+import { loadCommands } from './loadCommands.js';
+import * as log from './logger.js';
+import { registerSafetyHandlers } from './safety.js';
 
 let env;
 try {
@@ -17,7 +19,7 @@ catch (error) {
 }
 
 
-const eventsPath = path.join(__dirname, 'events');
+const eventsPath = path.join(import.meta.dirname, 'events');
 const eventFiles = fs.readdirSync(eventsPath).filter(file => file.endsWith('.js'));
 
 const client = new Client({ intents: [GatewayIntentBits.Guilds] });
@@ -28,7 +30,7 @@ log.info('Starting', { node: process.version });
 // Register events
 for (const file of eventFiles) {
   const filePath = path.join(eventsPath, file);
-  const event = require(filePath);
+  const { default: event } = await import(pathToFileURL(filePath).href);
   const handler = (...args) => event.execute(...args);
   if (event.once) {
     client.once(event.name, handler);
@@ -41,7 +43,7 @@ for (const file of eventFiles) {
 
 // Register commands
 client.commands = new Collection();
-for (const command of loadCommands()) {
+for (const command of await loadCommands()) {
   client.commands.set(command.data.name, command);
 }
 

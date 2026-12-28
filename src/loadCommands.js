@@ -1,20 +1,22 @@
-const fs = require('node:fs');
-const path = require('node:path');
-const log = require('./logger');
+import fs from 'node:fs';
+import path from 'node:path';
+import { pathToFileURL } from 'node:url';
+import * as log from './logger.js';
 
 /**
- * Loads every `.js` file in a folder that exports both `data` and `execute`.
+ * Loads every `.js` file in a folder whose default export has both `data`
+ * and `execute`.
  * Other `.js` files are skipped with a warning.
  *
  * @param {string} [dir] Absolute path of the folder.
- * @returns {import('./types').Command[]} The commands found.
+ * @returns {Promise<import('./types.js').Command[]>} The commands found.
  */
-function loadCommands(dir = path.join(__dirname, 'commands')) {
+export async function loadCommands(dir = path.join(import.meta.dirname, 'commands')) {
   const commands = [];
   for (const file of fs.readdirSync(dir).filter(name => name.endsWith('.js'))) {
     const filePath = path.join(dir, file);
-    const command = require(filePath);
-    if ('data' in command && 'execute' in command) {
+    const { default: command } = await import(pathToFileURL(filePath).href);
+    if (command && 'data' in command && 'execute' in command) {
       commands.push(command);
     }
     else {
@@ -23,5 +25,3 @@ function loadCommands(dir = path.join(__dirname, 'commands')) {
   }
   return commands;
 }
-
-module.exports = { loadCommands };
