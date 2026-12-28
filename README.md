@@ -11,6 +11,7 @@ A Discord bot with Venezuelan slang, built with [discord.js](https://discord.js.
 | `/cachetada [source] [target]` | A slap, with a random GIF from Giphy |
 | `/robar [source] [target]` | A robbery attempt, with a random local GIF |
 | `/mototaxi` | A random moto taxi ride through Caracas |
+| `/salsa` | Suggests a salsa song, with Spotify and YouTube links |
 | `/define [palabra]` | Defines a Venezuelan slang word, suggesting words as you type. Without one, shows a random word |
 
 ## Requirements
@@ -84,7 +85,7 @@ src/
   commands/           one file per command
   events/             one file per Discord event
   utils/              shared helpers
-  data/               the Venezuelan dictionary
+  data/               the Venezuelan dictionary and the salsa list
   assets/             images and GIFs
 test/
 ```
@@ -103,6 +104,11 @@ word. The definitions were written for this bot.
 
 `/define` shows the number of words in its description. Discord only updates it
 when you run `npm run deploy`, so run that after adding words.
+
+## Salsa
+
+The songs for `/salsa` are in `src/data/salsa.json`, with `titulo`, `artista` and,
+when known, the `spotify` track ID (the last part of the song's share link).
 
 ## License
 
