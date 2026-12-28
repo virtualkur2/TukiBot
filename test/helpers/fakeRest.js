@@ -1,5 +1,5 @@
-// Preloaded with `node -r`: replaces the upload to Discord.
-const { REST } = require('discord.js');
+// Preloaded with `node --import`: replaces the upload to Discord.
+import { REST } from 'discord.js';
 
 /**
  * Replaces the upload. It fails for routes that contain `bad-guild`.

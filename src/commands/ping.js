@@ -1,7 +1,7 @@
-const { SlashCommandBuilder } = require('discord.js');
+import { SlashCommandBuilder } from 'discord.js';
 
 /**
- * @type {import('../types').Command}
+ * @type {import('../types.js').Command}
  */
 const ping = {
   data: new SlashCommandBuilder()
@@ -18,4 +18,4 @@ const ping = {
   },
 };
 
-module.exports = ping;
+export default ping;

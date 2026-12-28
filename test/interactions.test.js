@@ -1,10 +1,10 @@
-const test = require('node:test');
-const assert = require('node:assert');
+import test from 'node:test';
+import assert from 'node:assert';
 
-const giphyClient = require('../src/giphyClient');
-const slap = require('../src/commands/slap');
-const robbery = require('../src/commands/robbery');
-const interactionCreate = require('../src/events/interactionCreate');
+import giphyClient from '../src/giphyClient.js';
+import slap from '../src/commands/slap.js';
+import robbery from '../src/commands/robbery.js';
+import interactionCreate from '../src/events/interactionCreate.js';
 
 /**
  * Builds a stand-in interaction that records the calls made to Discord.

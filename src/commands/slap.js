@@ -1,10 +1,10 @@
-const { SlashCommandBuilder, AttachmentBuilder } = require('discord.js');
-const giphyClient = require('../giphyClient');
-const log = require('../logger');
+import { SlashCommandBuilder, AttachmentBuilder } from 'discord.js';
+import giphyClient from '../giphyClient.js';
+import * as log from '../logger.js';
 const slapGifs = { q: 'slap', limit: 100 };
 
 /**
- * @type {import('../types').Command}
+ * @type {import('../types.js').Command}
  */
 const slap = {
   data: new SlashCommandBuilder()
@@ -51,4 +51,4 @@ const slap = {
   },
 };
 
-module.exports = slap;
+export default slap;

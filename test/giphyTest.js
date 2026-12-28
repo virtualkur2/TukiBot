@@ -1,6 +1,6 @@
 // Manual check of the Giphy search: node test/giphyTest.js
-require('dotenv').config();
-const giphyClient = require('../src/giphyClient');
+import 'dotenv/config';
+import giphyClient from '../src/giphyClient.js';
 
 giphyClient.search('gifs', { q: 'slap', limit: 100 })
   .then(({ data }) => {

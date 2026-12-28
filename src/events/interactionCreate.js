@@ -1,5 +1,5 @@
-const { Events, MessageFlags } = require('discord.js');
-const log = require('../logger');
+import { Events, MessageFlags } from 'discord.js';
+import * as log from '../logger.js';
 
 /**
  * Tells the user that a command failed, with the call Discord accepts for the
@@ -27,7 +27,7 @@ async function sendError(interaction) {
 }
 
 /**
- * @type {import('../types').Event}
+ * @type {import('../types.js').Event}
  */
 const interactionCreate = {
   name: Events.InteractionCreate,
@@ -64,4 +64,4 @@ const interactionCreate = {
   },
 };
 
-module.exports = interactionCreate;
+export default interactionCreate;

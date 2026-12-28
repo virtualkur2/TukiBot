@@ -1,5 +1,5 @@
-const { SlashCommandBuilder } = require('discord.js');
-const { createPicker } = require('../utils');
+import { SlashCommandBuilder } from 'discord.js';
+import { createPicker } from '../utils/index.js';
 
 const locations = [
   'Petare',
@@ -73,7 +73,7 @@ const nextStreet = createPicker(streets);
 const nextSituation = createPicker(situations);
 
 /**
- * @type {import('../types').Command}
+ * @type {import('../types.js').Command}
  */
 const mototaxi = {
   data: new SlashCommandBuilder()
@@ -98,4 +98,4 @@ const mototaxi = {
   },
 };
 
-module.exports = mototaxi;
+export default mototaxi;

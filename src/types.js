@@ -18,4 +18,4 @@
  * @property {(...args: any[]) => unknown} execute Handles the event.
  */
 
-module.exports = {};
+export {};
