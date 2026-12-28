@@ -1,5 +1,14 @@
 [
   {
+    "palabra": "abasto",
+    "tipo": "sustantivo masculino",
+    "definicion": "Tienda pequeña de víveres.",
+    "ejemplo": "Baja al abasto y compra harina.",
+    "variantes": [
+      "abastos"
+    ]
+  },
+  {
     "palabra": "abollado",
     "tipo": "adjetivo",
     "definicion": "Golpeado, hundido o en mal estado.",
@@ -40,6 +49,18 @@
     "ejemplo": "Mi abuelo fue adeco toda la vida.",
     "variantes": [
       "adeca"
+    ]
+  },
+  {
+    "palabra": "agallúo",
+    "tipo": "adjetivo",
+    "definicion": "Ambicioso o codicioso, que lo quiere todo para sí y nunca le basta.",
+    "ejemplo": "No seas agallúo, deja algo para los demás.",
+    "variantes": [
+      "agallu'o",
+      "agallúa",
+      "agalludo",
+      "agalluda"
     ]
   },
   {
@@ -92,6 +113,15 @@
     "ejemplo": "Le dimos el aguinaldo al conserje.",
     "variantes": [
       "aguinaldos"
+    ]
+  },
+  {
+    "palabra": "alcabala",
+    "tipo": "sustantivo femenino",
+    "definicion": "Punto de control de la policía o los militares en una vía.",
+    "ejemplo": "Nos pararon en la alcabala.",
+    "variantes": [
+      "alcabalas"
     ]
   },
   {
@@ -314,10 +344,28 @@
     "despectivo": true
   },
   {
+    "palabra": "billuyo",
+    "tipo": "sustantivo masculino",
+    "definicion": "Dinero en efectivo.",
+    "ejemplo": "Ese carro cuesta un billuyo.",
+    "variantes": [
+      "billullo"
+    ]
+  },
+  {
     "palabra": "bochinche",
     "tipo": "sustantivo masculino",
     "definicion": "Desorden y ruido, con risas y falta de seriedad.",
     "ejemplo": "Se prendió el bochinche en el salón."
+  },
+  {
+    "palabra": "bochinchero",
+    "tipo": "adjetivo",
+    "definicion": "Que arma desorden y bromea sin parar.",
+    "ejemplo": "Los bochincheros del fondo del salón.",
+    "variantes": [
+      "bochinchera"
+    ]
   },
   {
     "palabra": "bola",
@@ -339,6 +387,17 @@
     "tipo": "sustantivo femenino",
     "definicion": "Alguien que da pena ajena o llama demasiado la atención. «Estar boleta» es quedar en evidencia.",
     "ejemplo": "No grites así, qué boleta."
+  },
+  {
+    "palabra": "boliburgués",
+    "tipo": "sustantivo",
+    "definicion": "Forma despectiva de llamar a quien se enriqueció a la sombra del gobierno bolivariano.",
+    "ejemplo": "Lo tildaron de boliburgués.",
+    "variantes": [
+      "boliburguesa",
+      "boliburgueses"
+    ],
+    "despectivo": true
   },
   {
     "palabra": "bolo",
@@ -388,6 +447,12 @@
       "brujo",
       "brujear"
     ]
+  },
+  {
+    "palabra": "budare",
+    "tipo": "sustantivo masculino",
+    "definicion": "Plancha redonda donde se cocinan las arepas.",
+    "ejemplo": "Pon el budare al fuego."
   },
   {
     "palabra": "buitre",
@@ -530,6 +595,24 @@
     ]
   },
   {
+    "palabra": "cambur",
+    "tipo": "sustantivo masculino",
+    "definicion": "Banana. También un puesto cómodo en el gobierno.",
+    "ejemplo": "Le dieron un cambur en la alcaldía.",
+    "variantes": [
+      "cambures"
+    ]
+  },
+  {
+    "palabra": "camionetica",
+    "tipo": "sustantivo femenino",
+    "definicion": "Autobús pequeño de transporte urbano.",
+    "ejemplo": "Agarra la camionetica de Chacaíto.",
+    "variantes": [
+      "camioneticas"
+    ]
+  },
+  {
     "palabra": "campanear",
     "tipo": "verbo",
     "definicion": "Vigilar o seguir con la vista algo o a alguien.",
@@ -562,6 +645,15 @@
       "carajito",
       "caraja",
       "carajita"
+    ]
+  },
+  {
+    "palabra": "caraota",
+    "tipo": "sustantivo femenino",
+    "definicion": "Frijol negro, parte del pabellón criollo.",
+    "ejemplo": "Pabellón sin caraotas no es pabellón.",
+    "variantes": [
+      "caraotas"
     ]
   },
   {
@@ -647,6 +739,15 @@
     "ejemplo": "Chamo, ¿qué más?",
     "variantes": [
       "chama"
+    ]
+  },
+  {
+    "palabra": "chavista",
+    "tipo": "sustantivo",
+    "definicion": "Seguidor de Hugo Chávez o de su movimiento político.",
+    "ejemplo": "Su tío es chavista.",
+    "variantes": [
+      "chavistas"
     ]
   },
   {
@@ -881,10 +982,34 @@
     ]
   },
   {
+    "palabra": "cotiza",
+    "tipo": "sustantivo femenino",
+    "definicion": "Sandalia rústica, muy usada en el llano.",
+    "ejemplo": "Bailó joropo en cotizas.",
+    "variantes": [
+      "cotizas"
+    ]
+  },
+  {
     "palabra": "cotorra",
     "tipo": "sustantivo femenino",
     "definicion": "Charla larga para convencer o engatusar a alguien.",
     "ejemplo": "Me metió una cotorra y terminé comprando."
+  },
+  {
+    "palabra": "cotufa",
+    "tipo": "sustantivo femenino",
+    "definicion": "Palomita de maíz.",
+    "ejemplo": "Compra cotufas para la película.",
+    "variantes": [
+      "cotufas"
+    ]
+  },
+  {
+    "palabra": "cuadrar",
+    "tipo": "verbo",
+    "definicion": "Organizar algo o ponerse de acuerdo.",
+    "ejemplo": "Vamos a cuadrar lo del sábado."
   },
   {
     "palabra": "cuaima",
@@ -981,6 +1106,12 @@
     ]
   },
   {
+    "palabra": "despecho",
+    "tipo": "sustantivo masculino",
+    "definicion": "Dolor por una ruptura o un amor no correspondido.",
+    "ejemplo": "Puso música de despecho."
+  },
+  {
     "palabra": "despelote",
     "tipo": "sustantivo masculino",
     "definicion": "Desorden o caos total.",
@@ -997,6 +1128,34 @@
     "tipo": "sustantivo masculino",
     "definicion": "Hombre que anda cortejando a todas, incluso a las parejas ajenas.",
     "ejemplo": "Ese echaperros no descansa."
+  },
+  {
+    "palabra": "echón",
+    "tipo": "adjetivo",
+    "definicion": "Presumido, que alardea de lo que tiene o hace.",
+    "ejemplo": "No seas tan echón.",
+    "variantes": [
+      "echona"
+    ]
+  },
+  {
+    "palabra": "embarrar",
+    "tipo": "verbo",
+    "definicion": "Ensuciar con algo pegajoso. También meter la pata.",
+    "ejemplo": "Embarraste todo con ese comentario.",
+    "variantes": [
+      "embarrarla"
+    ]
+  },
+  {
+    "palabra": "emparamar",
+    "tipo": "verbo",
+    "definicion": "Mojar por completo.",
+    "ejemplo": "El aguacero me emparamó.",
+    "variantes": [
+      "emparamarse",
+      "emparamado"
+    ]
   },
   {
     "palabra": "empatarse",
@@ -1055,6 +1214,17 @@
       "enchavar",
       "enchavada"
     ]
+  },
+  {
+    "palabra": "enchufado",
+    "tipo": "adjetivo",
+    "definicion": "Quien goza de privilegios o negocios por sus contactos políticos. Se usa como crítica.",
+    "ejemplo": "Ese enchufado estrena carro cada año.",
+    "variantes": [
+      "enchufada",
+      "enchufáo"
+    ],
+    "despectivo": true
   },
   {
     "palabra": "encucáo",
@@ -1133,6 +1303,26 @@
     "ejemplo": "¡Épale! ¿Qué más?"
   },
   {
+    "palabra": "escoñetar",
+    "tipo": "verbo",
+    "definicion": "Romper o dañar algo por completo. Es vulgar.",
+    "ejemplo": "Escoñetó el teléfono.",
+    "variantes": [
+      "escoñetado"
+    ]
+  },
+  {
+    "palabra": "escuálido",
+    "tipo": "sustantivo",
+    "definicion": "Forma despectiva de llamar a quien se opone al chavismo.",
+    "ejemplo": "En la marcha le gritaron escuálido.",
+    "variantes": [
+      "escuálida",
+      "escuálidos"
+    ],
+    "despectivo": true
+  },
+  {
     "palabra": "esguañingáo",
     "tipo": "adjetivo",
     "definicion": "Roto, desarmado o que ya no sirve.",
@@ -1140,6 +1330,15 @@
     "variantes": [
       "esguañinga'o",
       "esguañingado"
+    ]
+  },
+  {
+    "palabra": "espichar",
+    "tipo": "verbo",
+    "definicion": "Desinflar o pinchar algo.",
+    "ejemplo": "Se me espichó un caucho.",
+    "variantes": [
+      "espichado"
     ]
   },
   {
@@ -1152,10 +1351,22 @@
     ]
   },
   {
+    "palabra": "fastidio",
+    "tipo": "sustantivo masculino",
+    "definicion": "Aburrimiento o molestia.",
+    "ejemplo": "Qué fastidio esperar."
+  },
+  {
     "palabra": "filo",
     "tipo": "sustantivo masculino",
     "definicion": "Hambre.",
     "ejemplo": "Tengo un filo que no veo."
+  },
+  {
+    "palabra": "flojera",
+    "tipo": "sustantivo femenino",
+    "definicion": "Pereza, falta de ganas.",
+    "ejemplo": "Me da flojera salir."
   },
   {
     "palabra": "flux",
@@ -1168,6 +1379,15 @@
     "tipo": "sustantivo masculino",
     "definicion": "Petardo pequeño de Navidad. También quien se molesta por nada.",
     "ejemplo": "No le digas nada, que es un fosforito."
+  },
+  {
+    "palabra": "franela",
+    "tipo": "sustantivo femenino",
+    "definicion": "Camiseta.",
+    "ejemplo": "Ponte una franela limpia.",
+    "variantes": [
+      "franelas"
+    ]
   },
   {
     "palabra": "fría",
@@ -1267,6 +1487,15 @@
     "ejemplo": "Deja de hablar gamelote."
   },
   {
+    "palabra": "gandola",
+    "tipo": "sustantivo femenino",
+    "definicion": "Camión grande con remolque.",
+    "ejemplo": "Hay una gandola atravesada en la autopista.",
+    "variantes": [
+      "gandolas"
+    ]
+  },
+  {
     "palabra": "gargajo",
     "tipo": "sustantivo masculino",
     "definicion": "Flema o saliva que se escupe.",
@@ -1306,6 +1535,12 @@
     "ejemplo": "Nos comimos una sopa de guacucos."
   },
   {
+    "palabra": "guaracha",
+    "tipo": "sustantivo femenino",
+    "definicion": "Fiesta, relajo y broma. También un ritmo musical.",
+    "ejemplo": "Se la pasa en la guaracha."
+  },
+  {
     "palabra": "guáramo",
     "tipo": "sustantivo masculino",
     "definicion": "Valor, temple y ganas para enfrentar algo difícil.",
@@ -1330,10 +1565,25 @@
     "ejemplo": "Un guarapo bien frío para el calor."
   },
   {
+    "palabra": "guarimba",
+    "tipo": "sustantivo femenino",
+    "definicion": "Protesta que cierra calles con barricadas.",
+    "ejemplo": "No pudimos pasar por la guarimba.",
+    "variantes": [
+      "guarimbas"
+    ]
+  },
+  {
     "palabra": "guaya",
     "tipo": "sustantivo femenino",
     "definicion": "Cadena gruesa y vistosa, de oro o plata. También un cable de acero.",
     "ejemplo": "Anda con tremenda guaya."
+  },
+  {
+    "palabra": "guayabo",
+    "tipo": "sustantivo masculino",
+    "definicion": "Tristeza o nostalgia por amor. También el árbol de la guayaba.",
+    "ejemplo": "Tiene un guayabo desde que se fue."
   },
   {
     "palabra": "guayoyo",
@@ -1363,10 +1613,25 @@
     "ejemplo": "No pelees por una güevonada."
   },
   {
+    "palabra": "guillo",
+    "tipo": "sustantivo masculino",
+    "definicion": "Cautela, estar pendiente de lo que pasa.",
+    "ejemplo": "Ponle guillo a la puerta."
+  },
+  {
     "palabra": "guiso",
     "tipo": "sustantivo masculino",
     "definicion": "Negocio turbio o trampa para sacar dinero. También un guisado.",
     "ejemplo": "Ahí hay tremendo guiso."
+  },
+  {
+    "palabra": "hallaca",
+    "tipo": "sustantivo femenino",
+    "definicion": "Masa de maíz rellena de guiso, envuelta en hojas de plátano. Es el plato de Navidad.",
+    "ejemplo": "Mi mamá hace las mejores hallacas.",
+    "variantes": [
+      "hallacas"
+    ]
   },
   {
     "palabra": "hediondo",
@@ -1440,6 +1705,15 @@
     "ejemplo": "El jalabola le carga el maletín al jefe.",
     "variantes": [
       "jalabolas"
+    ]
+  },
+  {
+    "palabra": "jalar",
+    "tipo": "verbo",
+    "definicion": "Tirar de algo. «Jalar bolas» es adular.",
+    "ejemplo": "Deja de jalarle al jefe.",
+    "variantes": [
+      "halar"
     ]
   },
   {
@@ -1525,6 +1799,21 @@
     ]
   },
   {
+    "palabra": "ladillar",
+    "tipo": "verbo",
+    "definicion": "Fastidiar, molestar con insistencia. Es vulgar.",
+    "ejemplo": "Deja de ladillar."
+  },
+  {
+    "palabra": "lambucio",
+    "tipo": "adjetivo",
+    "definicion": "Glotón que siempre anda pendiente de la comida ajena.",
+    "ejemplo": "El lambucio se comió mi tequeño.",
+    "variantes": [
+      "lambucia"
+    ]
+  },
+  {
     "palabra": "landro",
     "tipo": "sustantivo masculino",
     "definicion": "Forma corta de «malandro».",
@@ -1538,6 +1827,12 @@
     "variantes": [
       "latas"
     ]
+  },
+  {
+    "palabra": "lechosa",
+    "tipo": "sustantivo femenino",
+    "definicion": "Papaya.",
+    "ejemplo": "Me provoca un jugo de lechosa."
   },
   {
     "palabra": "lechúo",
@@ -1668,6 +1963,12 @@
     "variantes": [
       "mamarra"
     ]
+  },
+  {
+    "palabra": "mamera",
+    "tipo": "sustantivo femenino",
+    "definicion": "Fastidio o pocas ganas de hacer algo. Es vulgar.",
+    "ejemplo": "¡Qué mamera hacer esa cola!"
   },
   {
     "palabra": "mandinga",
@@ -1861,6 +2162,12 @@
     "ejemplo": "¡Mosca con el escalón!"
   },
   {
+    "palabra": "mototaxi",
+    "tipo": "sustantivo masculino",
+    "definicion": "Moto que se usa como taxi, o quien la conduce.",
+    "ejemplo": "Pide un mototaxi, que vamos tarde."
+  },
+  {
     "palabra": "muérgano",
     "tipo": "adjetivo",
     "definicion": "Persona mala, sin sentimientos.",
@@ -1908,6 +2215,12 @@
     "ejemplo": "La policía desactivó un niple."
   },
   {
+    "palabra": "nota",
+    "tipo": "sustantivo femenino",
+    "definicion": "Sensación agradable o algo que se disfruta: «¡qué nota!».",
+    "ejemplo": "La playa estaba de una nota."
+  },
+  {
     "palabra": "ñángara",
     "tipo": "sustantivo",
     "definicion": "Forma coloquial de llamar a un comunista o izquierdista.",
@@ -1927,6 +2240,12 @@
     "variantes": [
       "ñera"
     ]
+  },
+  {
+    "palabra": "ñinga",
+    "tipo": "sustantivo femenino",
+    "definicion": "Un poquito, casi nada.",
+    "ejemplo": "Dame una ñinga de azúcar."
   },
   {
     "palabra": "olío",
@@ -2068,6 +2387,16 @@
     "ejemplo": "Ese problema es papaya."
   },
   {
+    "palabra": "papeado",
+    "tipo": "adjetivo",
+    "definicion": "Musculoso.",
+    "ejemplo": "Anda papeado desde que va al gimnasio.",
+    "variantes": [
+      "papeada",
+      "papeáo"
+    ]
+  },
+  {
     "palabra": "papelón",
     "tipo": "sustantivo masculino",
     "definicion": "Bloque de azúcar morena de caña. «Pasar un papelón» es hacer el ridículo.",
@@ -2104,6 +2433,12 @@
     "definicion": "Un pescado muy sabroso. También forma despectiva de llamar a un hombre afeminado.",
     "ejemplo": "El domingo comimos pargo frito.",
     "despectivo": true
+  },
+  {
+    "palabra": "parranda",
+    "tipo": "sustantivo femenino",
+    "definicion": "Salida nocturna de fiesta con música. En Navidad, el grupo que va cantando.",
+    "ejemplo": "Anoche nos fuimos de parranda."
   },
   {
     "palabra": "pasapalo",
@@ -2354,6 +2689,12 @@
     "ejemplo": "El paseo estuvo de pinga."
   },
   {
+    "palabra": "pinta",
+    "tipo": "sustantivo femenino",
+    "definicion": "La ropa o apariencia de alguien. También un tipo sospechoso.",
+    "ejemplo": "¡Qué pinta cargas hoy!"
+  },
+  {
     "palabra": "pira",
     "tipo": "sustantivo femenino",
     "definicion": "Huida o salida rápida. «Irse de pira» es marcharse o escaparse.",
@@ -2552,6 +2893,15 @@
     ]
   },
   {
+    "palabra": "real",
+    "tipo": "sustantivo masculino",
+    "definicion": "Dinero. Se usa sobre todo en plural: «los reales».",
+    "ejemplo": "No tengo reales para el pasaje.",
+    "variantes": [
+      "reales"
+    ]
+  },
+  {
     "palabra": "recogelatas",
     "tipo": "sustantivo",
     "definicion": "Forma despectiva de llamar a quien vive de recoger latas para venderlas.",
@@ -2563,6 +2913,12 @@
     "tipo": "sustantivo femenino",
     "definicion": "Acción de dos o más contra uno solo.",
     "ejemplo": "Le hicieron una redoblona."
+  },
+  {
+    "palabra": "resolver",
+    "tipo": "verbo",
+    "definicion": "Salir del paso o arreglárselas con lo que hay.",
+    "ejemplo": "Aquí se resuelve como sea."
   },
   {
     "palabra": "resuelve",
@@ -2674,6 +3030,21 @@
     "ejemplo": "¡Sóbate, que eso dolió!"
   },
   {
+    "palabra": "sobrado",
+    "tipo": "adjetivo",
+    "definicion": "Que es muy bueno en algo, o que se cree superior.",
+    "ejemplo": "Ese chamo está sobrado en matemáticas.",
+    "variantes": [
+      "sobrada"
+    ]
+  },
+  {
+    "palabra": "sute",
+    "tipo": "adjetivo",
+    "definicion": "Flaco, pequeño o enclenque. Se usa en los Andes.",
+    "ejemplo": "Ese muchacho está muy sute."
+  },
+  {
     "palabra": "tabla",
     "tipo": "sustantivo femenino",
     "definicion": "Antiguo billete de cien bolívares, por su color marrón.",
@@ -2704,6 +3075,15 @@
     "ejemplo": "Pégalo con teipe."
   },
   {
+    "palabra": "tequeño",
+    "tipo": "sustantivo masculino",
+    "definicion": "Dedo de queso envuelto en masa y frito.",
+    "ejemplo": "En la fiesta volaron los tequeños.",
+    "variantes": [
+      "tequeños"
+    ]
+  },
+  {
     "palabra": "tercio",
     "tipo": "sustantivo masculino",
     "definicion": "Botella de cerveza de un tercio de litro.",
@@ -2722,6 +3102,12 @@
       "tierrúa"
     ],
     "despectivo": true
+  },
+  {
+    "palabra": "tigre",
+    "tipo": "sustantivo masculino",
+    "definicion": "Trabajo extra para ganar algo más. «Matar un tigre» es hacerlo. También el animal.",
+    "ejemplo": "Los fines de semana mato tigres pintando casas."
   },
   {
     "palabra": "tinoquito",
@@ -2773,6 +3159,12 @@
     "variantes": [
       "tracalera"
     ]
+  },
+  {
+    "palabra": "tranca",
+    "tipo": "sustantivo femenino",
+    "definicion": "Atasco de tráfico.",
+    "ejemplo": "Hay una tranca en la Francisco Fajardo."
   },
   {
     "palabra": "transformista",
@@ -2930,6 +3322,12 @@
     "despectivo": true
   },
   {
+    "palabra": "vuelto",
+    "tipo": "sustantivo masculino",
+    "definicion": "Dinero que te devuelven al pagar.",
+    "ejemplo": "Se te olvidó el vuelto."
+  },
+  {
     "palabra": "yanqui",
     "tipo": "sustantivo",
     "definicion": "Forma despectiva de llamar a las personas de Estados Unidos.",
@@ -2995,5 +3393,20 @@
     "tipo": "sustantivo masculino",
     "definicion": "Alboroto, lío o desorden grande.",
     "ejemplo": "Se formó un zaperoco en la reunión."
+  },
+  {
+    "palabra": "zarcillo",
+    "tipo": "sustantivo masculino",
+    "definicion": "Arete.",
+    "ejemplo": "Perdí un zarcillo.",
+    "variantes": [
+      "zarcillos"
+    ]
+  },
+  {
+    "palabra": "zumbar",
+    "tipo": "verbo",
+    "definicion": "Lanzar o arrojar algo.",
+    "ejemplo": "Zúmbame las llaves."
   }
 ]
