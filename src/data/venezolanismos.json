@@ -1572,6 +1572,16 @@
     "ejemplo": "Lo matraquearon en la alcabala."
   },
   {
+    "palabra": "menol",
+    "tipo": "sustantivo",
+    "definicion": "Forma callejera de decir «menor»: un muchacho o joven. También se usa para dirigirse a cualquiera, como «chamo».",
+    "ejemplo": "¿Qué es lo que, menol?",
+    "variantes": [
+      "menor",
+      "menores"
+    ]
+  },
+  {
     "palabra": "metiche",
     "tipo": "adjetivo",
     "definicion": "Persona que se mete en lo que no le importa.",
