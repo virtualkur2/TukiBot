@@ -1,6 +1,6 @@
 import { EmbedBuilder, SlashCommandBuilder } from 'discord.js';
-import { findWord, wordCount } from '../dictionary.js';
-import { createPicker } from '../utils/index.js';
+import { findByPrefix, findWord, showable, wordCount } from '../dictionary.js';
+import { createPicker, shuffle } from '../utils/index.js';
 
 const NOTE = 'Recogemos la palabra tal como se usa en la calle. ' +
   'No pretendemos ofender ni menospreciar a nadie.';
@@ -15,6 +15,12 @@ const nextIntro = createPicker([
   'Párame bolas:',
   'Oído al tambor:',
 ]);
+
+// The most suggestions, and the longest text for each, that Discord accepts.
+const MAX_SUGGESTIONS = 25;
+const MAX_SUGGESTION_LENGTH = 100;
+
+const nextWord = createPicker(showable);
 
 const nextNotFound = createPicker([
   'Épale, menol, esa palabra no la cargo en la libreta. Pregunta otra, pues.',
@@ -43,6 +49,20 @@ function buildCard({ palabra, tipo, definicion, ejemplo, despectivo }) {
 }
 
 /**
+ * Turns an entry into a suggestion: the word and the start of its meaning.
+ *
+ * @param {import('../dictionary.js').Entry} entry Entry to offer.
+ * @returns {{ name: string, value: string }} What Discord shows, and what it sends back.
+ */
+function toSuggestion({ palabra, definicion }) {
+  const name = `${palabra} · ${definicion}`;
+  return {
+    name: name.length > MAX_SUGGESTION_LENGTH ? `${name.slice(0, MAX_SUGGESTION_LENGTH - 1)}…` : name,
+    value: palabra,
+  };
+}
+
+/**
  * @type {import('../types.js').Command}
  */
 const define = {
@@ -51,27 +71,41 @@ const define = {
     .setDescription(`¿Tas perdido, menol? Me sé ${wordCount} palabras de la calle`)
     .addStringOption(option =>
       option.setName('palabra')
-        .setDescription('Una sola palabra')
-        .setRequired(true)
+        .setDescription('Una sola palabra. Déjala vacía para una al azar')
+        .setRequired(false)
+        .setAutocomplete(true)
         .setMaxLength(50),
     ),
   /**
    * Answers with a card defining the word, or with a street phrase if it is
-   * not in the dictionary. What the user typed is never repeated back.
+   * not in the dictionary. Without a word, it shows a random one. What the
+   * user typed is never repeated back.
    *
    * @param {import('discord.js').ChatInputCommandInteraction} interaction The slash command received.
    * @returns {Promise<unknown>}
    */
   async execute(interaction) {
-    const word = interaction.options.getString('palabra').trim();
+    const word = interaction.options.getString('palabra')?.trim();
     if (/\s/.test(word)) {
       return interaction.reply('Una sola palabra, menol. Tampoco es un discurso.');
     }
-    const entry = findWord(word);
+    const entry = word ? findWord(word) : nextWord();
     if (!entry) {
       return interaction.reply(nextNotFound());
     }
     return interaction.reply({ content: nextIntro(), embeds: [buildCard(entry)] });
+  },
+  /**
+   * Suggests words while the user types. With nothing typed, the suggestions
+   * are random.
+   *
+   * @param {import('discord.js').AutocompleteInteraction} interaction What is being typed.
+   * @returns {Promise<void>}
+   */
+  async autocomplete(interaction) {
+    const typed = interaction.options.getFocused().trim();
+    const entries = typed ? findByPrefix(typed) : shuffle(showable);
+    await interaction.respond(entries.slice(0, MAX_SUGGESTIONS).map(toSuggestion));
   },
 };
 

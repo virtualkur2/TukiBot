@@ -1,6 +1,6 @@
 {
   "name": "tukibot",
-  "version": "2.5.0",
+  "version": "2.6.0",
   "description": "A Tuki Bot for Discord",
   "type": "module",
   "main": "./src/index.js",

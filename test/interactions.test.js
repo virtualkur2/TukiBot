@@ -119,3 +119,34 @@ test('each command is logged with its server, result and duration, without the u
     severity: 'INFO', message: 'Command completed', command: 'x', guildId: '42',
   });
 });
+
+/**
+ * Builds a stand-in for the request Discord sends while the user types.
+ *
+ * @param {object} command The command being typed.
+ * @returns {any} The stand-in.
+ */
+function fakeAutocomplete(command) {
+  return {
+    isChatInputCommand: () => false,
+    isAutocomplete: () => true,
+    commandName: 'x',
+    client: { commands: new Map([['x', command]]) },
+  };
+}
+
+test('suggestions are asked of the command', async () => {
+  const calls = [];
+
+  await interactionCreate.execute(fakeAutocomplete({ autocomplete: async () => calls.push('autocomplete') }));
+
+  assert.deepStrictEqual(calls, ['autocomplete']);
+});
+
+test('failing suggestions are logged, not thrown', async (t) => {
+  t.mock.method(console, 'error', () => null);
+
+  await interactionCreate.execute(fakeAutocomplete({ autocomplete: async () => { throw new Error('boom'); } }));
+
+  assert.strictEqual(console.error.mock.callCount(), 1);
+});
