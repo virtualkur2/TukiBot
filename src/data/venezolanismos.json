@@ -20,7 +20,8 @@
     "definicion": "Persona dejada, sin ánimo ni ganas de hacer nada.",
     "ejemplo": "Muévete, que estás muy achantado.",
     "variantes": [
-      "achantada"
+      "achantada",
+      "achantao"
     ]
   },
   {
@@ -42,13 +43,14 @@
     ]
   },
   {
-    "palabra": "agarra'o",
+    "palabra": "agarráo",
     "tipo": "adjetivo",
     "definicion": "Tacaño, que no suelta ni una moneda.",
-    "ejemplo": "Ese agarra'o nunca paga.",
+    "ejemplo": "Ese agarráo nunca paga.",
     "variantes": [
-      "agarrao",
-      "agarrado"
+      "agarrado",
+      "agarráa",
+      "agarrá"
     ]
   },
   {
@@ -69,6 +71,7 @@
     "definicion": "Aguado, sin consistencia, como un guarapo. También de tono verdoso.",
     "ejemplo": "Este café quedó aguarapado.",
     "variantes": [
+      "aguarapao",
       "aguarapada"
     ]
   },
@@ -110,6 +113,12 @@
     "variantes": [
       "alpargatas"
     ]
+  },
+  {
+    "palabra": "amapuchar",
+    "tipo": "verbo",
+    "definicion": "Muestra de cariño con abrazos y mimos.",
+    "ejemplo": "Te voy a amapuchar"
   },
   {
     "palabra": "amapuche",
@@ -188,13 +197,16 @@
     ]
   },
   {
-    "palabra": "arrequinta'o",
+    "palabra": "arrequintáo",
     "tipo": "adjetivo",
-    "definicion": "De temperamento muy fuerte, que se enciende rápido.",
-    "ejemplo": "Ese señor es arrequinta'o.",
+    "definicion": "Muy subido o ajustado, sobre todo dicho de la ropa: unos pantalones jalados hasta bien arriba. También se dice de alguien de temperamento fuerte.",
+    "ejemplo": "Tengo los pantalones arrequintáos.",
     "variantes": [
-      "arrequintao",
-      "arrequintado"
+      "arrequintá",
+      "arrequintado",
+      "arrequintada",
+      "arrequintaos",
+      "arrequintados"
     ]
   },
   {
@@ -566,6 +578,13 @@
     "ejemplo": "No te dejes caribear."
   },
   {
+     "palabra": "cartelúo",
+     "tipo": "adjetivo",
+     "definicion": "Que llama mucho la atención o se las da de importante. Se dice de una persona presumida y de algo vistoso o lujoso. También aplica a eventos, como fiestas, películas, etc.",
+     "ejemplo": "Se compró una moto cartelúa para pasearse por el barrio.",
+     "variantes": ["cartelúa", "carteludo", "carteluda"]
+   },
+  {
     "palabra": "carupanero",
     "tipo": "adjetivo",
     "definicion": "Persona nacida en Carúpano. También un chorizo famoso de allí.",
@@ -803,14 +822,12 @@
     "ejemplo": "¡Cónchale, se me olvidó!"
   },
   {
-    "palabra": "conchu'o",
+    "palabra": "conchúo",
     "tipo": "adjetivo",
     "definicion": "Caradura, sinvergüenza, que hace lo que quiere sin pensar en nadie.",
-    "ejemplo": "¡Qué conchu'o, se comió mi almuerzo!",
+    "ejemplo": "¡Qué conchúo, se comió mi almuerzo!",
     "variantes": [
-      "conchu'a",
-      "conchuo",
-      "conchua",
+      "conchúa",
       "conchudo",
       "conchuda"
     ]
@@ -911,13 +928,14 @@
     "ejemplo": "Me dio culillo pasar por ahí de noche."
   },
   {
-    "palabra": "culillu'o",
+    "palabra": "culillúo",
     "tipo": "adjetivo",
     "definicion": "Miedoso, que se asusta por todo.",
-    "ejemplo": "No seas culillu'o.",
+    "ejemplo": "No seas culillúo.",
     "variantes": [
-      "culilluo",
-      "culilludo"
+      "culillua",
+      "culilludo",
+      "culilluda"
     ]
   },
   {
@@ -948,12 +966,12 @@
     "ejemplo": "El concierto estuvo depinga."
   },
   {
-    "palabra": "despaloma'o",
+    "palabra": "despalomáo",
     "tipo": "adjetivo",
     "definicion": "Despistado, que no se entera de nada.",
-    "ejemplo": "Andas despaloma'o.",
+    "ejemplo": "Andas despalomáo.",
     "variantes": [
-      "despalomao",
+      "despalomá",
       "despalomado"
     ]
   },
@@ -986,6 +1004,17 @@
     "tipo": "sustantivo masculino",
     "definicion": "Novio, novia o pareja. También la relación entre ambos.",
     "ejemplo": "Vino con su empate."
+  },
+  {
+    "palabra": "empepáo",
+    "tipo": "adjetivo",
+    "definicion": "Muy entusiasmado, enganchado u obsesionado con algo o alguien. También quien está bajo los efectos de pastillas, las «pepas».",
+    "ejemplo": "Anda empepá con la serie y no sale de la casa.",
+    "variantes": [
+      "empepá",
+      "empepada",
+      "empepado"
+    ]
   },
   {
     "palabra": "encaletarse",
@@ -1022,13 +1051,14 @@
     ]
   },
   {
-    "palabra": "encuca'o",
+    "palabra": "encucáo",
     "tipo": "adjetivo",
-    "definicion": "Hombre dominado por la atracción sexual hacia una mujer. Es vulgar.",
-    "ejemplo": "Está encuca'o y no escucha consejos.",
+    "definicion": "Hombre dominado por la atracción sexual hacia una mujer. También aplica a las lesbianas, aunque no tan frecuentemenete, se prefiere «empepá»",
+    "ejemplo": "Está encucáo y no escucha consejos.",
     "variantes": [
-      "encucao",
-      "encucado"
+      "encucá",
+      "encucado",
+      "encucada"
     ]
   },
   {
@@ -1038,43 +1068,40 @@
     "ejemplo": "No te engoriles por tan poco."
   },
   {
-    "palabra": "engüayaba'o",
+    "palabra": "engüayabáo",
     "tipo": "adjetivo",
     "definicion": "Afligido por un asunto del corazón; con guayabo.",
-    "ejemplo": "Sigue engüayaba'o por la ex.",
+    "ejemplo": "Sigue engüayabáo por la ex.",
     "variantes": [
-      "engüayabao",
       "engüayabado"
     ]
   },
   {
-    "palabra": "enhierra'o",
+    "palabra": "enhierráo",
     "tipo": "adjetivo",
     "definicion": "Que anda armado.",
-    "ejemplo": "Cuidado, que ese anda enhierra'o.",
+    "ejemplo": "Cuidado, que ese anda enhierráo.",
     "variantes": [
-      "enhierrao",
-      "enhierrado"
+      "enhierrado",
+      "enyerráo"
     ]
   },
   {
-    "palabra": "enpierna'o",
+    "palabra": "enpiernáo",
     "tipo": "adjetivo",
-    "definicion": "Muy enamorado y apegado a su pareja, sobre todo por el sexo.",
-    "ejemplo": "Anda enpierna'o y no sale.",
+    "definicion": "Muy enamorado y apegado a su pareja, sobre todo por el sexo. Dícese del que yace en la cama durante el acto sexual.",
+    "ejemplo": "Anda enpiernáo y no sale.",
     "variantes": [
-      "enpiernao",
       "empiernao",
       "empiernado"
     ]
   },
   {
-    "palabra": "enratona'o",
+    "palabra": "enratonáo",
     "tipo": "adjetivo",
     "definicion": "Con resaca.",
-    "ejemplo": "Amanecí enratona'o.",
+    "ejemplo": "Amanecí enratonáo.",
     "variantes": [
-      "enratonao",
       "enratonado"
     ]
   },
@@ -1085,8 +1112,7 @@
     "ejemplo": "Le envenenó el motor a la moto.",
     "variantes": [
       "envenar",
-      "envenena'o",
-      "envenenao"
+      "envenenáo"
     ]
   },
   {
@@ -1096,12 +1122,11 @@
     "ejemplo": "¡Épale! ¿Qué más?"
   },
   {
-    "palabra": "esguañinga'o",
+    "palabra": "esguañingáo",
     "tipo": "adjetivo",
     "definicion": "Roto, desarmado o que ya no sirve.",
-    "ejemplo": "El control quedó esguañinga'o.",
+    "ejemplo": "El control quedó esguañingáo.",
     "variantes": [
-      "esguañingao",
       "esguañingado"
     ]
   },
@@ -1166,12 +1191,11 @@
     ]
   },
   {
-    "palabra": "fuma'o",
+    "palabra": "fumáo",
     "tipo": "adjetivo",
     "definicion": "Que está bajo los efectos de una droga, o que dice cosas sin sentido.",
-    "ejemplo": "¿Tú como que estás fuma'o?",
+    "ejemplo": "¿Tú como que estás fumáo?",
     "variantes": [
-      "fumao",
       "fumado"
     ]
   },
@@ -1457,12 +1481,11 @@
     "ejemplo": "Deja de jurungar mi bolso."
   },
   {
-    "palabra": "kilu'o",
+    "palabra": "kilúo",
     "tipo": "adjetivo",
     "definicion": "Gordo o relleno.",
-    "ejemplo": "El gato está kilu'o.",
+    "ejemplo": "El gato está kilúo.",
     "variantes": [
-      "kiluo",
       "kiludo"
     ]
   },
@@ -1503,14 +1526,13 @@
     ]
   },
   {
-    "palabra": "lechu'o",
+    "palabra": "lechúo",
     "tipo": "adjetivo",
     "definicion": "Con mucha suerte, que sale bien de todo.",
-    "ejemplo": "¡Qué lechu'o, ganó otra vez!",
+    "ejemplo": "¡Qué lechúo, ganó otra vez!",
     "variantes": [
-      "lechuo",
       "lechudo",
-      "lechu'a"
+      "lechúa"
     ]
   },
   {
@@ -1592,13 +1614,13 @@
     ]
   },
   {
-    "palabra": "mama'o",
+    "palabra": "mamáo",
     "tipo": "adjetivo",
     "definicion": "Agotado, sin fuerzas.",
-    "ejemplo": "Llegué mama'o del trabajo.",
+    "ejemplo": "Llegué mamáo del trabajo.",
     "variantes": [
-      "mamao",
-      "mamado"
+      "mamado",
+      "mamáa"
     ]
   },
   {
@@ -1765,13 +1787,14 @@
     "ejemplo": "¡Qué molleja de calor!"
   },
   {
-    "palabra": "molleju'o",
+    "palabra": "mollejúo",
     "tipo": "adjetivo",
     "definicion": "Lleno, completo o muy grande. Se usa en el Zulia.",
-    "ejemplo": "Sirvieron un plato molleju'o.",
+    "ejemplo": "Sirvieron un plato mollejúo.",
     "variantes": [
-      "mollejuo",
-      "mollejudo"
+      "mollejudo",
+      "mollejúa",
+      "mollejuda"
     ]
   },
   {
@@ -1835,8 +1858,15 @@
     "definicion": "Expresa asombro o admiración. Es muy propia de Lara.",
     "ejemplo": "¡Na'guara de calor!",
     "variantes": [
-      "naguara"
+      "naguará"
     ]
+  },
+  {
+    "palabra": "na'güevoná",
+    "tipo": "interjección",
+    "definicion": "Exclamación de asombro, admiración o fastidio ante algo exagerado. Viene de «una güevonada» y es vulgar. La versión suave, muy de Lara, es «na'guara».",
+    "ejemplo": "¡Na'güevoná de cola la que hay en la autopista!",
+    "variantes": ["naguevoná", "na'güevonada", "naguevonada"]
   },
   {
     "palabra": "niche",
@@ -1873,13 +1903,13 @@
     ]
   },
   {
-    "palabra": "oli'o",
+    "palabra": "olío",
     "tipo": "adjetivo",
     "definicion": "Bajo los efectos de la cocaína.",
-    "ejemplo": "Ese tipo anda oli'o.",
+    "ejemplo": "Ese tipo anda olío.",
     "variantes": [
-      "olio",
-      "oliao"
+      "huelío",
+      "hueliao"
     ]
   },
   {
@@ -1916,12 +1946,11 @@
     ]
   },
   {
-    "palabra": "paju'o",
+    "palabra": "pajúo",
     "tipo": "adjetivo",
     "definicion": "Tonto, hablador o que no guarda secretos. Es vulgar y alude a la masturbación.",
-    "ejemplo": "El paju'o contó la sorpresa.",
+    "ejemplo": "El pajúo contó la sorpresa.",
     "variantes": [
-      "pajuo",
       "pajudo"
     ]
   },
@@ -2079,6 +2108,15 @@
     ]
   },
   {
+    "palabra": "patatús",
+    "tipo": "sustantivo masculino",
+    "definicion": "Desmayo, ataque o malestar repentino, casi siempre por un susto, un disgusto o una mala noticia. Parecido al yeyo.",
+    "ejemplo": "Cuando vio el recibo de la luz casi le da un patatús.",
+    "variantes": [
+      "patatú"
+    ]
+  },
+  {
     "palabra": "patilla",
     "tipo": "sustantivo femenino",
     "definicion": "Sandía.",
@@ -2116,12 +2154,12 @@
     ]
   },
   {
-    "palabra": "pe'o",
+    "palabra": "péo",
     "tipo": "sustantivo masculino",
-    "definicion": "Gas intestinal. También un problema, lío o discusión.",
-    "ejemplo": "Se armó un pe'o en la casa.",
+    "definicion": "Un problema, lío o discusión. Gas intestinal.",
+    "ejemplo": "Se armó un péo en la casa.",
     "variantes": [
-      "peo"
+
     ]
   },
   {
@@ -2164,12 +2202,11 @@
     ]
   },
   {
-    "palabra": "pelu'o",
+    "palabra": "pelúo",
     "tipo": "adjetivo",
     "definicion": "Difícil, complicado.",
-    "ejemplo": "El parcial estuvo pelu'o.",
+    "ejemplo": "El exámen parcial estuvo pelúo.",
     "variantes": [
-      "peluo",
       "peludo"
     ]
   },
@@ -2294,6 +2331,16 @@
     "ejemplo": "Se puso feo y nos fuimos de pira."
   },
   {
+    "palabra": "pitiyanqui",
+    "tipo": "sustantivo",
+    "definicion": "Forma despectiva de llamar a quien imita o admira en exceso lo de Estados Unidos, o defiende sus intereses. Se usa mucho como insulto político. Viene del francés «petit» (pequeño) y «yanqui».",
+    "ejemplo": "Lo llamaron pitiyanqui porque todo lo gringo le parece mejor.",
+    "variantes": [
+      "pitiyanquis"
+    ],
+    "despectivo": true
+  },
+  {
     "palabra": "pisos",
     "tipo": "sustantivo masculino",
     "definicion": "Zapatos.",
@@ -2320,7 +2367,7 @@
   {
     "palabra": "pollo",
     "tipo": "sustantivo masculino",
-    "definicion": "Flema que se escupe. También el ave.",
+    "definicion": "Flema que se escupe, gargajo. También el ave.",
     "ejemplo": "Qué asco, escupió un pollo."
   },
   {
@@ -2358,12 +2405,11 @@
     "ejemplo": "QLQ, menol, ¿todo bien?"
   },
   {
-    "palabra": "queda'o",
+    "palabra": "quedáo",
     "tipo": "adjetivo",
     "definicion": "Sin ambición ni ánimo.",
-    "ejemplo": "No te quedes queda'o.",
+    "ejemplo": "Ese chamo anda es quedáo.",
     "variantes": [
-      "quedao",
       "quedado"
     ]
   },
@@ -2377,12 +2423,11 @@
     ]
   },
   {
-    "palabra": "quesu'o",
+    "palabra": "quesúo",
     "tipo": "adjetivo",
     "definicion": "Con muchas ganas por llevar tiempo sin sexo.",
-    "ejemplo": "En la calle le dicen quesu'o.",
+    "ejemplo": "En la calle le dicen quesúo.",
     "variantes": [
-      "quesuo",
       "quesudo"
     ]
   },
@@ -2428,12 +2473,11 @@
     ]
   },
   {
-    "palabra": "raspa'o",
+    "palabra": "raspáo",
     "tipo": "sustantivo masculino",
     "definicion": "Hielo rallado con sirope. También quien reprobó una materia.",
-    "ejemplo": "Me comí un raspa'o de colita.",
+    "ejemplo": "Me comí un raspáo de colita.",
     "variantes": [
-      "raspao",
       "raspado"
     ]
   },
@@ -2453,12 +2497,11 @@
     "ejemplo": "¡Qué raya salir así!"
   },
   {
-    "palabra": "raya'o",
+    "palabra": "rayáo",
     "tipo": "adjetivo",
     "definicion": "Que tiene mala fama por lo que ha hecho.",
-    "ejemplo": "Está raya'o en todo el barrio.",
+    "ejemplo": "Está rayáo en todo el barrio.",
     "variantes": [
-      "rayao",
       "rayado"
     ]
   },
@@ -2624,13 +2667,12 @@
     ]
   },
   {
-    "palabra": "tierru'o",
+    "palabra": "tierrúo",
     "tipo": "adjetivo",
     "definicion": "Forma despectiva y clasista de llamar a quien vive en un barrio humilde.",
-    "ejemplo": "Decirle tierru'o a alguien es puro desprecio.",
+    "ejemplo": "Decirle tierrúo a alguien es puro desprecio.",
     "variantes": [
-      "tierruo",
-      "tierru'a"
+      "tierrúa"
     ],
     "despectivo": true
   },
@@ -2715,12 +2757,11 @@
     "despectivo": true
   },
   {
-    "palabra": "tumba'o",
+    "palabra": "tumbáo",
     "tipo": "adjetivo",
     "definicion": "Persona a la que le robaron. También una forma de caminar con estilo.",
-    "ejemplo": "Camina con su tumba'o.",
+    "ejemplo": "Camina con su tumbáo.",
     "variantes": [
-      "tumbao",
       "tumbado"
     ]
   },
@@ -2860,7 +2901,10 @@
     "palabra": "yeyo",
     "tipo": "sustantivo masculino",
     "definicion": "Desmayo o malestar repentino.",
-    "ejemplo": "Casi me da un yeyo con esa factura."
+    "ejemplo": "Casi me da un yeyo con esa factura.",
+    "variantes": [
+      "yeya"
+    ]
   },
   {
     "palabra": "yunta",
