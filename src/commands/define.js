@@ -1,9 +1,20 @@
-import { SlashCommandBuilder } from 'discord.js';
+import { EmbedBuilder, SlashCommandBuilder } from 'discord.js';
 import { findWord, wordCount } from '../dictionary.js';
 import { createPicker } from '../utils/index.js';
 
-const NOTE = 'Nota: recogemos la palabra tal como se usa en la calle. ' +
+const NOTE = 'Recogemos la palabra tal como se usa en la calle. ' +
   'No pretendemos ofender ni menospreciar a nadie.';
+const YELLOW = 0xf2c200;
+const RED = 0xc0392b;
+
+const nextIntro = createPicker([
+  'Pendiente ahí, menol:',
+  'Anota ahí:',
+  'Te la explico, mi pana:',
+  'Esa me la sé:',
+  'Párame bolas:',
+  'Oído al tambor:',
+]);
 
 const nextNotFound = createPicker([
   'Épale, menol, esa palabra no la cargo en la libreta. Pregunta otra, pues.',
@@ -15,16 +26,20 @@ const nextNotFound = createPicker([
 ]);
 
 /**
- * Lays out a dictionary entry as a Discord message.
+ * Lays out a dictionary entry as a Discord card (an "embed").
  *
  * @param {import('../dictionary.js').Entry} entry Entry to show.
- * @returns {string} The message, in Discord markdown.
+ * @returns {EmbedBuilder} The card.
  */
-function format({ palabra, tipo, definicion, ejemplo, despectivo }) {
-  const title = palabra[0].toUpperCase() + palabra.slice(1);
-  const lines = [`**${title}** *(${tipo})*`, definicion, `*Ejemplo: «${ejemplo}»*`];
-  if (despectivo) lines.push('', NOTE);
-  return lines.join('\n');
+function buildCard({ palabra, tipo, definicion, ejemplo, despectivo }) {
+  const card = new EmbedBuilder()
+    .setColor(despectivo ? RED : YELLOW)
+    .setTitle(palabra[0].toUpperCase() + palabra.slice(1))
+    .setDescription(`*${tipo}*\n\n${definicion}`)
+    .addFields({ name: 'Así se usa', value: `«${ejemplo}»` })
+    .setFooter({ text: `El diccionario de Tuki · ${wordCount} palabras` });
+  if (despectivo) card.addFields({ name: 'Nota', value: NOTE });
+  return card;
 }
 
 /**
@@ -41,7 +56,7 @@ const define = {
         .setMaxLength(50),
     ),
   /**
-   * Answers with the definition of a word, or with a street phrase if it is
+   * Answers with a card defining the word, or with a street phrase if it is
    * not in the dictionary. What the user typed is never repeated back.
    *
    * @param {import('discord.js').ChatInputCommandInteraction} interaction The slash command received.
@@ -53,7 +68,10 @@ const define = {
       return interaction.reply('Una sola palabra, menol. Tampoco es un discurso.');
     }
     const entry = findWord(word);
-    return interaction.reply(entry ? format(entry) : nextNotFound());
+    if (!entry) {
+      return interaction.reply(nextNotFound());
+    }
+    return interaction.reply({ content: nextIntro(), embeds: [buildCard(entry)] });
   },
 };
 
