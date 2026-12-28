@@ -48,11 +48,9 @@
     "definicion": "Tacaño, que no suelta ni una moneda.",
     "ejemplo": "Ese agarráo nunca paga.",
     "variantes": [
-      "agarrao",
       "agarrado",
       "agarráa",
-      "agarrá",
-      "agarraa"
+      "agarrá"
     ]
   },
   {
@@ -204,7 +202,7 @@
     "definicion": "Muy subido o ajustado, sobre todo dicho de la ropa: unos pantalones jalados hasta bien arriba. También se dice de alguien de temperamento fuerte.",
     "ejemplo": "Tengo los pantalones arrequintáos.",
     "variantes": [
-      "arrequintao",
+      "arrequintá",
       "arrequintado",
       "arrequintada",
       "arrequintaos",
@@ -830,8 +828,6 @@
     "ejemplo": "¡Qué conchúo, se comió mi almuerzo!",
     "variantes": [
       "conchúa",
-      "conchuo",
-      "conchua",
       "conchudo",
       "conchuda"
     ]
@@ -937,8 +933,6 @@
     "definicion": "Miedoso, que se asusta por todo.",
     "ejemplo": "No seas culillúo.",
     "variantes": [
-      "culillúa",
-      "culilluo",
       "culillua",
       "culilludo",
       "culilluda"
@@ -977,7 +971,7 @@
     "definicion": "Despistado, que no se entera de nada.",
     "ejemplo": "Andas despalomáo.",
     "variantes": [
-      "despalomao",
+      "despalomá",
       "despalomado"
     ]
   },
@@ -1010,6 +1004,17 @@
     "tipo": "sustantivo masculino",
     "definicion": "Novio, novia o pareja. También la relación entre ambos.",
     "ejemplo": "Vino con su empate."
+  },
+  {
+    "palabra": "empepáo",
+    "tipo": "adjetivo",
+    "definicion": "Muy entusiasmado, enganchado u obsesionado con algo o alguien. También quien está bajo los efectos de pastillas, las «pepas».",
+    "ejemplo": "Anda empepá con la serie y no sale de la casa.",
+    "variantes": [
+      "empepá",
+      "empepada",
+      "empepado"
+    ]
   },
   {
     "palabra": "encaletarse",
@@ -1048,11 +1053,12 @@
   {
     "palabra": "encucáo",
     "tipo": "adjetivo",
-    "definicion": "Hombre dominado por la atracción sexual hacia una mujer. Es vulgar.",
+    "definicion": "Hombre dominado por la atracción sexual hacia una mujer. También aplica a las lesbianas, aunque no tan frecuentemenete, se prefiere «empepá»",
     "ejemplo": "Está encucáo y no escucha consejos.",
     "variantes": [
-      "encucao",
-      "encucado"
+      "encucá",
+      "encucado",
+      "encucada"
     ]
   },
   {
@@ -1067,7 +1073,6 @@
     "definicion": "Afligido por un asunto del corazón; con guayabo.",
     "ejemplo": "Sigue engüayabáo por la ex.",
     "variantes": [
-      "engüayabao",
       "engüayabado"
     ]
   },
@@ -1077,10 +1082,8 @@
     "definicion": "Que anda armado.",
     "ejemplo": "Cuidado, que ese anda enhierráo.",
     "variantes": [
-      "enhierrao",
       "enhierrado",
-      "enyerráo",
-      "enyerrao"
+      "enyerráo"
     ]
   },
   {
@@ -1089,7 +1092,6 @@
     "definicion": "Muy enamorado y apegado a su pareja, sobre todo por el sexo. Dícese del que yace en la cama durante el acto sexual.",
     "ejemplo": "Anda enpiernáo y no sale.",
     "variantes": [
-      "enpiernao",
       "empiernao",
       "empiernado"
     ]
@@ -1100,7 +1102,6 @@
     "definicion": "Con resaca.",
     "ejemplo": "Amanecí enratonáo.",
     "variantes": [
-      "enratonao",
       "enratonado"
     ]
   },
@@ -1111,8 +1112,7 @@
     "ejemplo": "Le envenenó el motor a la moto.",
     "variantes": [
       "envenar",
-      "envenenáo",
-      "envenenao"
+      "envenenáo"
     ]
   },
   {
@@ -1127,7 +1127,6 @@
     "definicion": "Roto, desarmado o que ya no sirve.",
     "ejemplo": "El control quedó esguañingáo.",
     "variantes": [
-      "esguañingao",
       "esguañingado"
     ]
   },
@@ -1197,7 +1196,6 @@
     "definicion": "Que está bajo los efectos de una droga, o que dice cosas sin sentido.",
     "ejemplo": "¿Tú como que estás fumáo?",
     "variantes": [
-      "fumao",
       "fumado"
     ]
   },
@@ -1488,7 +1486,6 @@
     "definicion": "Gordo o relleno.",
     "ejemplo": "El gato está kilúo.",
     "variantes": [
-      "kiluo",
       "kiludo"
     ]
   },
@@ -1534,8 +1531,6 @@
     "definicion": "Con mucha suerte, que sale bien de todo.",
     "ejemplo": "¡Qué lechúo, ganó otra vez!",
     "variantes": [
-      "lechuo",
-      "lechua",
       "lechudo",
       "lechúa"
     ]
@@ -1624,10 +1619,8 @@
     "definicion": "Agotado, sin fuerzas.",
     "ejemplo": "Llegué mamáo del trabajo.",
     "variantes": [
-      "mamao",
       "mamado",
-      "mamáa",
-      "mamaa"
+      "mamáa"
     ]
   },
   {
@@ -1799,10 +1792,8 @@
     "definicion": "Lleno, completo o muy grande. Se usa en el Zulia.",
     "ejemplo": "Sirvieron un plato mollejúo.",
     "variantes": [
-      "mollejuo",
       "mollejudo",
       "mollejúa",
-      "mollejua",
       "mollejuda"
     ]
   },
@@ -1867,7 +1858,6 @@
     "definicion": "Expresa asombro o admiración. Es muy propia de Lara.",
     "ejemplo": "¡Na'guara de calor!",
     "variantes": [
-      "naguara",
       "naguará"
     ]
   },
@@ -1918,7 +1908,6 @@
     "definicion": "Bajo los efectos de la cocaína.",
     "ejemplo": "Ese tipo anda olío.",
     "variantes": [
-      "olio",
       "huelío",
       "hueliao"
     ]
@@ -1962,7 +1951,6 @@
     "definicion": "Tonto, hablador o que no guarda secretos. Es vulgar y alude a la masturbación.",
     "ejemplo": "El pajúo contó la sorpresa.",
     "variantes": [
-      "pajuo",
       "pajudo"
     ]
   },
@@ -2125,7 +2113,6 @@
     "definicion": "Desmayo, ataque o malestar repentino, casi siempre por un susto, un disgusto o una mala noticia. Parecido al yeyo.",
     "ejemplo": "Cuando vio el recibo de la luz casi le da un patatús.",
     "variantes": [
-      "patatus",
       "patatú"
     ]
   },
@@ -2172,7 +2159,7 @@
     "definicion": "Un problema, lío o discusión. Gas intestinal.",
     "ejemplo": "Se armó un péo en la casa.",
     "variantes": [
-      "peo"
+
     ]
   },
   {
@@ -2220,7 +2207,6 @@
     "definicion": "Difícil, complicado.",
     "ejemplo": "El exámen parcial estuvo pelúo.",
     "variantes": [
-      "peluo",
       "peludo"
     ]
   },
@@ -2424,7 +2410,6 @@
     "definicion": "Sin ambición ni ánimo.",
     "ejemplo": "Ese chamo anda es quedáo.",
     "variantes": [
-      "quedao",
       "quedado"
     ]
   },
@@ -2443,7 +2428,6 @@
     "definicion": "Con muchas ganas por llevar tiempo sin sexo.",
     "ejemplo": "En la calle le dicen quesúo.",
     "variantes": [
-      "quesuo",
       "quesudo"
     ]
   },
@@ -2494,7 +2478,6 @@
     "definicion": "Hielo rallado con sirope. También quien reprobó una materia.",
     "ejemplo": "Me comí un raspáo de colita.",
     "variantes": [
-      "raspao",
       "raspado"
     ]
   },
@@ -2519,7 +2502,6 @@
     "definicion": "Que tiene mala fama por lo que ha hecho.",
     "ejemplo": "Está rayáo en todo el barrio.",
     "variantes": [
-      "rayao",
       "rayado"
     ]
   },
@@ -2690,7 +2672,6 @@
     "definicion": "Forma despectiva y clasista de llamar a quien vive en un barrio humilde.",
     "ejemplo": "Decirle tierrúo a alguien es puro desprecio.",
     "variantes": [
-      "tierruo",
       "tierrúa"
     ],
     "despectivo": true
@@ -2781,7 +2762,6 @@
     "definicion": "Persona a la que le robaron. También una forma de caminar con estilo.",
     "ejemplo": "Camina con su tumbáo.",
     "variantes": [
-      "tumbao",
       "tumbado"
     ]
   },
