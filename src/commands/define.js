@@ -1,5 +1,5 @@
 import { SlashCommandBuilder } from 'discord.js';
-import { findWord } from '../dictionary.js';
+import { findWord, wordCount } from '../dictionary.js';
 import { createPicker } from '../utils/index.js';
 
 const NOTE = 'Nota: recogemos la palabra tal como se usa en la calle. ' +
@@ -33,7 +33,7 @@ function format({ palabra, tipo, definicion, ejemplo, despectivo }) {
 const define = {
   data: new SlashCommandBuilder()
     .setName('define')
-    .setDescription('Te explico una palabra venezolana')
+    .setDescription(`¿Tas perdido, menol? Me sé ${wordCount} palabras de la calle`)
     .addStringOption(option =>
       option.setName('palabra')
         .setDescription('Una sola palabra')

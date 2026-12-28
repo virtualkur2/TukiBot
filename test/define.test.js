@@ -77,3 +77,9 @@ test('every entry is complete, fits in a message and can be found', async () => 
     assert.ok((await ask(entry.palabra)).length <= 2000, entry.palabra);
   }
 });
+
+test('the command description says how many words there are', () => {
+  const { description } = define.data.toJSON();
+
+  assert.ok(description.includes(` ${words.length} `), description);
+});

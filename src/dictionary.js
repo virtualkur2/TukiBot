@@ -39,6 +39,9 @@ for (const entry of words) {
   }
 }
 
+/** How many words the dictionary defines, not counting their variants. */
+export const wordCount = words.length;
+
 /**
  * Looks a word up in the dictionary.
  *
