@@ -4,6 +4,12 @@ const { EventEmitter } = require('node:events');
 const { Events } = require('discord.js');
 const { registerSafetyHandlers } = require('../src/safety');
 
+/**
+ * Registers the handlers on a fake client and process.
+ *
+ * @param {import('node:test').TestContext} t Test context, used to silence the logs.
+ * @returns {{ client: any, proc: any, calls: string[] }} The fakes, and the calls made to them.
+ */
 function setup(t) {
   t.mock.method(console, 'log', () => null);
   t.mock.method(console, 'error', () => null);
@@ -36,3 +42,14 @@ for (const signal of ['SIGINT', 'SIGTERM']) {
     assert.deepStrictEqual(calls, ['destroy', 'exit 0']);
   });
 }
+
+test('closing the connection during shutdown is not reported as a problem', async (t) => {
+  const { client, proc } = setup(t);
+  client.destroy = async () => client.emit(Events.ShardReconnecting, 0);
+
+  proc.emit('SIGINT');
+  await new Promise(setImmediate);
+
+  const messages = console.log.mock.calls.map(call => JSON.parse(call.arguments[0]).message);
+  assert.deepStrictEqual(messages, ['Shutting down']);
+});

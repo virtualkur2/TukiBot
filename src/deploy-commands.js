@@ -1,6 +1,7 @@
 const { REST, Routes } = require('discord.js');
 const { requireEnv } = require('./config');
 const { loadCommands } = require('./loadCommands');
+const { serializeError } = require('./logger');
 require('dotenv').config();
 
 let env;
@@ -18,7 +19,10 @@ const commands = loadCommands().map(command => command.data.toJSON());
 // Construct and prepare an instance of the REST module
 const rest = new REST({ version: '10' }).setToken(env.DISCORD_BOT_TOKEN);
 
-// and deploy your commands!
+/**
+ * Registers the commands in every server, one at a time. A failure is reported
+ * and sets the exit status to 1, and the remaining servers are still tried.
+ */
 (async () => {
   for (const guildId of guilds) {
     try {
@@ -35,7 +39,7 @@ const rest = new REST({ version: '10' }).setToken(env.DISCORD_BOT_TOKEN);
     }
     catch (error) {
       // And of course, make sure you catch and log any errors!
-      console.error(error);
+      console.error(serializeError(error));
       process.exitCode = 1;
     }
   }

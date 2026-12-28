@@ -6,7 +6,13 @@ const slap = require('../src/commands/slap');
 const robbery = require('../src/commands/robbery');
 const interactionCreate = require('../src/events/interactionCreate');
 
-// Records the order of the calls made to Discord.
+/**
+ * Builds a stand-in interaction that records the calls made to Discord.
+ *
+ * @param {string[]} calls Receives the name of each call, in order.
+ * @param {{ deferred?: boolean, replied?: boolean }} [state] What was already sent.
+ * @returns {any} The stand-in.
+ */
 function fakeInteraction(calls, state = {}) {
   const record = name => async () => calls.push(name);
   return {
@@ -50,6 +56,14 @@ test('/robar defers before uploading the GIF', async () => {
   assert.deepStrictEqual(calls, ['deferReply', 'editReply']);
 });
 
+/**
+ * Sends the event handler a command that throws.
+ *
+ * @param {import('node:test').TestContext} t Test context, used to silence the logs.
+ * @param {{ deferred?: boolean, replied?: boolean }} state What was already sent.
+ * @param {object} [overrides] Properties that replace those of the stand-in.
+ * @returns {Promise<string[]>} The calls made to Discord.
+ */
 async function runFailingCommand(t, state, overrides = {}) {
   t.mock.method(console, 'log', () => null);
   t.mock.method(console, 'error', () => null);
@@ -80,5 +94,28 @@ test('error after replying: sends a follow-up', async (t) => {
 test('a failing error message does not throw', async (t) => {
   await runFailingCommand(t, {}, {
     reply: async () => { throw new Error('Unknown interaction'); },
+  });
+});
+
+test('each command is logged with its server, result and duration, without the user', async (t) => {
+  const lines = [];
+  t.mock.method(console, 'log', line => lines.push(line));
+  const command = { execute: async () => null };
+
+  await interactionCreate.execute({
+    ...fakeInteraction([]),
+    isChatInputCommand: () => true,
+    commandName: 'x',
+    guildId: '42',
+    user: { id: '999' },
+    client: { commands: new Map([['x', command]]) },
+  });
+
+  assert.strictEqual(lines.length, 1);
+  const { time, durationMs, ...entry } = JSON.parse(lines[0]);
+  assert.ok(time);
+  assert.strictEqual(typeof durationMs, 'number');
+  assert.deepStrictEqual(entry, {
+    severity: 'INFO', message: 'Command completed', command: 'x', guildId: '42',
   });
 });

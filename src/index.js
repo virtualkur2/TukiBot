@@ -3,6 +3,7 @@ const fs = require('node:fs');
 const path = require('node:path');
 const { requireEnv } = require('./config');
 const { loadCommands } = require('./loadCommands');
+const log = require('./logger');
 const { registerSafetyHandlers } = require('./safety');
 require('dotenv').config();
 
@@ -11,7 +12,7 @@ try {
   env = requireEnv(['DISCORD_BOT_TOKEN', 'GIPHY_API_KEY']);
 }
 catch (error) {
-  console.error(error.message);
+  log.error(error.message);
   process.exit(1);
 }
 
@@ -22,6 +23,7 @@ const eventFiles = fs.readdirSync(eventsPath).filter(file => file.endsWith('.js'
 const client = new Client({ intents: [GatewayIntentBits.Guilds] });
 
 registerSafetyHandlers(client);
+log.info('Starting', { node: process.version });
 
 // Register events
 for (const file of eventFiles) {
@@ -43,4 +45,8 @@ for (const command of loadCommands()) {
   client.commands.set(command.data.name, command);
 }
 
-client.login(env.DISCORD_BOT_TOKEN);
+// Exit with an error so that a service manager knows to restart the bot.
+client.login(env.DISCORD_BOT_TOKEN).catch(error => {
+  log.error('Login failed', { error });
+  process.exit(1);
+});

@@ -1,4 +1,11 @@
 const utils = {
+  /**
+   * Shuffles a copy of an array. The original is not changed.
+   *
+   * @template T
+   * @param {T[]} arr Array to shuffle. Any other value is returned as it is.
+   * @returns {T[]} The shuffled copy.
+   */
   shuffle: (arr) => {
     if (!Array.isArray(arr)) return arr;
     const array = arr.map(e => e);
@@ -11,8 +18,14 @@ const utils = {
     }
     return array;
   },
-  // Returns a function that gives one item per call, in random order,
-  // without repeating until all of them have been used.
+  /**
+   * Creates a function that returns one item per call, in random order, without
+   * repeating until all of them have been used.
+   *
+   * @template T
+   * @param {T[]} items Items to pick from.
+   * @returns {() => T | undefined} The picker. It returns `undefined` if there are no items.
+   */
   createPicker: (items) => {
     let remaining = [];
     return () => {
