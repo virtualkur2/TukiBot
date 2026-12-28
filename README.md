@@ -11,6 +11,7 @@ A Discord bot with Venezuelan slang, built with [discord.js](https://discord.js.
 | `/cachetada [source] [target]` | A slap, with a random GIF from Giphy |
 | `/robar [source] [target]` | A robbery attempt, with a random local GIF |
 | `/mototaxi` | A random moto taxi ride through Caracas |
+| `/define palabra` | Defines a Venezuelan slang word |
 
 ## Requirements
 
@@ -78,10 +79,12 @@ src/
   deploy-commands.js  registers the slash commands
   giphyClient.js      Giphy search
   loadCommands.js     reads commands/, for both of the above
+  dictionary.js       looks up words for /define
   logger.js           one JSON log line per event, without tokens or user data
   commands/           one file per command
   events/             one file per Discord event
   utils/              shared helpers
+  data/               the Venezuelan dictionary
   assets/             images and GIFs
 test/
 ```
@@ -90,6 +93,13 @@ To add a command, create a file in `src/commands/` that exports `data` (a
 `SlashCommandBuilder`) and `execute(interaction)`, then run `npm run deploy`.
 If it can take more than 3 seconds, call `interaction.deferReply()` first and
 answer with `interaction.editReply()`.
+
+## Dictionary
+
+The words are in `src/data/venezolanismos.json`, one entry each, with `palabra`,
+`tipo`, `definicion` and `ejemplo`. Two fields are optional: `variantes` for other
+forms that find the same entry, and `despectivo` to add a note to a demeaning
+word. The definitions were written for this bot.
 
 ## License
 
